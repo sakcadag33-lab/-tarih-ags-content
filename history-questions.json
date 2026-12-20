@@ -1377,6 +1377,266 @@
       ],
       "answer": 1,
       "explanation": "Birleşmiş Milletler, II. Dünya Savaşı sonrasında 1945'te kurulmuştur."
+    },
+    {
+      "id": "ags-tar-ek-070",
+      "category": "İlk Türk Devletleri",
+      "question": "Orhun Yazıtları hangi Türk devleti dönemine aittir?",
+      "options": [
+        "Asya Hun Devleti",
+        "I. Göktürk Devleti",
+        "II. Göktürk Devleti",
+        "Uygur Devleti"
+      ],
+      "answer": 2,
+      "explanation": "Orhun Yazıtları, II. Göktürk (Kutluk) Devleti hükümdarları ve devlet adamları adına dikilmiştir."
+    },
+    {
+      "id": "ags-tar-ek-071",
+      "category": "İlk Türk Devletleri",
+      "question": "Uygurların yerleşik yaşama geçmesinde aşağıdakilerden hangisi etkili olmuştur?",
+      "options": [
+        "Deniz ticaretine yönelmeleri",
+        "Maniheizmin etkisi ve tarımsal faaliyetlerin gelişmesi",
+        "Anadolu'ya göç etmeleri",
+        "Bizans'la siyasi birlik kurmaları"
+      ],
+      "answer": 1,
+      "explanation": "Maniheizmin savaşçılığı sınırlayan etkisi ve tarımın gelişmesi, Uygurlarda yerleşik yaşamı desteklemiştir."
+    },
+    {
+      "id": "ags-tar-ek-072",
+      "category": "Türk-İslam Tarihi",
+      "question": "Karahanlılarda hükümdarın görev ve yetkilerini anlatan siyasetname niteliğindeki eser hangisidir?",
+      "options": [
+        "Divânu Lügati't-Türk",
+        "Kutadgu Bilig",
+        "Atabetü'l-Hakayık",
+        "Divan-ı Hikmet"
+      ],
+      "answer": 1,
+      "explanation": "Yusuf Has Hacib'in Kutadgu Bilig'i, ideal devlet yönetimi ve hükümdarın sorumlulukları üzerinde durur."
+    },
+    {
+      "id": "ags-tar-ek-073",
+      "category": "Türk-İslam Tarihi",
+      "question": "Divânu Lügati't-Türk'ün yazarı kimdir?",
+      "options": [
+        "Edip Ahmet Yüknekî",
+        "Kaşgarlı Mahmud",
+        "Yusuf Has Hacib",
+        "Ahmet Yesevî"
+      ],
+      "answer": 1,
+      "explanation": "Kaşgarlı Mahmud, Türkçenin söz varlığını ve lehçelerini tanıtmak amacıyla Divânu Lügati't-Türk'ü yazmıştır."
+    },
+    {
+      "id": "ags-tar-ek-074",
+      "category": "Türkiye Selçuklu Tarihi",
+      "question": "Türkiye Selçuklu Devleti'nin başkentini İznik'ten Konya'ya taşıyan hükümdar kimdir?",
+      "options": [
+        "I. Kılıç Arslan",
+        "I. Mesut",
+        "II. Kılıç Arslan",
+        "I. Alaeddin Keykubad"
+      ],
+      "answer": 1,
+      "explanation": "I. Mesut döneminde başkent İznik'ten Konya'ya taşınmıştır."
+    },
+    {
+      "id": "ags-tar-ek-075",
+      "category": "Türkiye Selçuklu Tarihi",
+      "question": "Miryokefalon Savaşı hangi devletler arasında yapılmıştır?",
+      "options": [
+        "Türkiye Selçukluları ile Bizans",
+        "Osmanlı ile Bizans",
+        "Türkiye Selçukluları ile Moğollar",
+        "Büyük Selçuklular ile Gazneliler"
+      ],
+      "answer": 0,
+      "explanation": "1176 Miryokefalon Savaşı'nda II. Kılıç Arslan yönetimindeki Türkiye Selçukluları Bizans ordusunu yenmiştir."
+    },
+    {
+      "id": "ags-tar-ek-076",
+      "category": "Osmanlı Kültür ve Medeniyeti",
+      "question": "Osmanlı Devleti'nde padişahın tuğrasını çekmek ve devlet yazışmalarını yürütmekle görevli divan görevlisi kimdir?",
+      "options": [
+        "Kazasker",
+        "Nişancı",
+        "Defterdar",
+        "Reisülküttap"
+      ],
+      "answer": 1,
+      "explanation": "Nişancı, padişahın tuğrasını çeker; ferman ve berat gibi belgelerin düzenlenmesinde görev alırdı."
+    },
+    {
+      "id": "ags-tar-ek-077",
+      "category": "Osmanlı Kültür ve Medeniyeti",
+      "question": "Osmanlı maliyesinde gelir ve gider kayıtlarını tutan, bütçe işlerinden sorumlu divan üyesi kimdir?",
+      "options": [
+        "Defterdar",
+        "Kazasker",
+        "Şeyhülislam",
+        "Yeniçeri ağası"
+      ],
+      "answer": 0,
+      "explanation": "Defterdar, devletin mali işlerini yürütür ve gelir-gider kayıtlarını tutardı."
+    },
+    {
+      "id": "ags-tar-ek-078",
+      "category": "Osmanlı Kuruluş ve Yükselme",
+      "question": "Osmanlı Devleti'nin Rumeli'ye geçişinde üs olarak kullandığı ilk önemli kale hangisidir?",
+      "options": [
+        "Çimpe Kalesi",
+        "Kilitbahir Kalesi",
+        "Rumeli Hisarı",
+        "Anadolu Hisarı"
+      ],
+      "answer": 0,
+      "explanation": "Orhan Bey döneminde Bizans'taki iç mücadeleler sırasında alınan Çimpe Kalesi, Rumeli'deki ilk önemli Osmanlı üssü olmuştur."
+    },
+    {
+      "id": "ags-tar-ek-079",
+      "category": "Osmanlı Kuruluş ve Yükselme",
+      "question": "İstanbul'un fethinden sonra Karadeniz ticaret yolunun denetimini güçlendirmek amacıyla alınan önemli Ceneviz kolonisi hangisidir?",
+      "options": [
+        "Sakız",
+        "Kefe",
+        "Rodos",
+        "Kıbrıs"
+      ],
+      "answer": 1,
+      "explanation": "Kefe, 1475'te Osmanlı egemenliğine alınarak Karadeniz'in kuzeyindeki ticaret ve denetim güçlendirilmiştir."
+    },
+    {
+      "id": "ags-tar-ek-080",
+      "category": "Osmanlı Duraklama ve Gerileme",
+      "question": "Osmanlı Devleti'nde ilk kez Avrupa tarzında ıslahatların yoğunlaştığı dönem hangisidir?",
+      "options": [
+        "Lale Devri",
+        "Köprülüler Devri",
+        "Tanzimat Dönemi",
+        "II. Meşrutiyet"
+      ],
+      "answer": 0,
+      "explanation": "1718-1730 arasındaki Lale Devri'nde Avrupa örnek alınarak kültür, eğitim ve teknik alanlarda yenilikler yapılmıştır."
+    },
+    {
+      "id": "ags-tar-ek-081",
+      "category": "Osmanlı Duraklama ve Gerileme",
+      "question": "Karlofça Antlaşması hangi savaşın ardından imzalanmıştır?",
+      "options": [
+        "1683-1699 Osmanlı-Kutsal İttifak Savaşları",
+        "Osmanlı-Rus Savaşı (1768-1774)",
+        "Osmanlı-Avusturya Savaşı (1736-1739)",
+        "Osmanlı-Venedik Savaşı (1645-1669)"
+      ],
+      "answer": 0,
+      "explanation": "1699 Karlofça Antlaşması, 1683 II. Viyana Kuşatması sonrasında oluşan Kutsal İttifak savaşlarının ardından imzalanmıştır."
+    },
+    {
+      "id": "ags-tar-ek-082",
+      "category": "Osmanlı Dağılma Dönemi",
+      "question": "Sened-i İttifak hangi padişah döneminde imzalanmıştır?",
+      "options": [
+        "III. Selim",
+        "II. Mahmut",
+        "Abdülmecit",
+        "Abdülaziz"
+      ],
+      "answer": 1,
+      "explanation": "1808'de Alemdar Mustafa Paşa'nın girişimiyle ayanlarla Sened-i İttifak imzalanmış, padişah II. Mahmut'tur."
+    },
+    {
+      "id": "ags-tar-ek-083",
+      "category": "Osmanlı Dağılma Dönemi",
+      "question": "Tanzimat Fermanı hangi tarihte ilan edilmiştir?",
+      "options": [
+        "1808",
+        "1826",
+        "1839",
+        "1856"
+      ],
+      "answer": 2,
+      "explanation": "Tanzimat Fermanı, 3 Kasım 1839'da Gülhane'de Mustafa Reşit Paşa tarafından okunmuştur."
+    },
+    {
+      "id": "ags-tar-ek-084",
+      "category": "Osmanlı Dağılma Dönemi",
+      "question": "Islahat Fermanı'nın ilan edilmesinde aşağıdakilerden hangisi doğrudan etkili olmuştur?",
+      "options": [
+        "Kırım Savaşı sonrasında Avrupalı devletlerin baskısı",
+        "Balkan Savaşları'nın başlaması",
+        "Fransız İhtilali'nin hemen ardından kurulan meclis",
+        "I. Dünya Savaşı'nın sona ermesi"
+      ],
+      "answer": 0,
+      "explanation": "1856 Islahat Fermanı, Kırım Savaşı sonrasında Paris Antlaşması sürecinde Avrupa devletlerinin baskısıyla ilan edilmiştir."
+    },
+    {
+      "id": "ags-tar-ek-085",
+      "category": "Millî Mücadele Hazırlık Dönemi",
+      "question": "Amasya Genelgesi'nde millî mücadelenin gerekçesi ve yöntemi hangi ifadeyle belirtilmiştir?",
+      "options": [
+        "Milletin bağımsızlığını yine milletin azim ve kararı kurtaracaktır",
+        "Egemenlik kayıtsız şartsız padişahındır",
+        "Manda ve himaye kabul olunacaktır",
+        "Bütün yetkiler İstanbul Hükûmetine bırakılacaktır"
+      ],
+      "answer": 0,
+      "explanation": "Amasya Genelgesi, kurtuluşun milletin iradesi ve kararlılığıyla sağlanacağını ilan ederek millî egemenlik düşüncesini öne çıkarmıştır."
+    },
+    {
+      "id": "ags-tar-ek-086",
+      "category": "Millî Mücadele Hazırlık Dönemi",
+      "question": "Erzurum Kongresi'nde alınan kararlardan hangisi bütün ülkeyi ilgilendiren millî bir nitelik taşır?",
+      "options": [
+        "Doğu illerinin geçici olarak birleştirilmesi",
+        "Manda ve himayenin kabul edilmesi",
+        "Millî sınırlar içinde vatanın bir bütün olduğu ve parçalanamayacağı",
+        "Yalnızca bölgesel bir direniş örgütlenmesi"
+      ],
+      "answer": 2,
+      "explanation": "Vatanın bir bütün olduğu ve parçalanamayacağı kararı, bölgesel toplanan kongrenin millî nitelikli kararlarındandır."
+    },
+    {
+      "id": "ags-tar-ek-087",
+      "category": "Millî Mücadele",
+      "question": "Misakımillî kararları son Osmanlı Mebusan Meclisinde hangi tarihte kabul edilmiştir?",
+      "options": [
+        "23 Nisan 1920",
+        "28 Ocak 1920",
+        "19 Mayıs 1919",
+        "11 Ekim 1922"
+      ],
+      "answer": 1,
+      "explanation": "Misakımillî kararları, son Osmanlı Mebusan Meclisinde 28 Ocak 1920'de kabul edilmiştir."
+    },
+    {
+      "id": "ags-tar-ek-088",
+      "category": "Atatürk İlke ve İnkılapları",
+      "question": "Cumhuriyet döneminde ölçü ve tartı birimlerinin uluslararası sisteme uyarlanmasını sağlayan düzenleme hangi yıl yapılmıştır?",
+      "options": [
+        "1925",
+        "1926",
+        "1931",
+        "1934"
+      ],
+      "answer": 2,
+      "explanation": "Ölçüler Kanunu 1931'de kabul edilmiş, metre ve kilogram gibi uluslararası ölçü birimlerine geçiş sağlanmıştır."
+    },
+    {
+      "id": "ags-tar-ek-089",
+      "category": "Çağdaş Türk ve Dünya Tarihi",
+      "question": "NATO hangi yıl kurulmuştur?",
+      "options": [
+        "1945",
+        "1947",
+        "1949",
+        "1952"
+      ],
+      "answer": 2,
+      "explanation": "Kuzey Atlantik Antlaşması Örgütü (NATO), 4 Nisan 1949'da kurulmuştur. Türkiye 1952'de üye olmuştur."
     }
   ]
 }
