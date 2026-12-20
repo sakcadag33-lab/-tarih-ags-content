@@ -480,6 +480,383 @@
       ],
       "answer": 1,
       "explanation": "İyonya'da özgür düşünce ortamı, bilim ve felsefenin gelişmesine katkı sağladı."
+    },
+    {
+      "id": "ags-tar-ek-001",
+      "category": "İslamiyet Öncesi Türk Tarihi",
+      "question": "Türklerde ölülerin ardından düzenlenen törene ne ad verilirdi?",
+      "options": [
+        "Şölen",
+        "Toy",
+        "Sagu",
+        "Yuğ"
+      ],
+      "answer": 3,
+      "explanation": "Yuğ, ölen kişinin ardından düzenlenen cenaze törenidir."
+    },
+    {
+      "id": "ags-tar-ek-002",
+      "category": "İslamiyet Öncesi Türk Tarihi",
+      "question": "Eski Türklerde mezar çevresine dikilen taş heykellere ne ad verilirdi?",
+      "options": [
+        "Balbal",
+        "Tamga",
+        "Otağ",
+        "Bengü taş"
+      ],
+      "answer": 0,
+      "explanation": "Balballar, ölen kişinin öldürdüğü düşmanları temsil ettiğine inanılan taşlardır."
+    },
+    {
+      "id": "ags-tar-ek-003",
+      "category": "İslamiyet Öncesi Türk Tarihi",
+      "question": "Türk tarihinde ilk kez yerleşik yaşama geçen devlet hangisidir?",
+      "options": [
+        "Avrupa Hunları",
+        "Uygurlar",
+        "Asya Hunları",
+        "I. Kök Türkler"
+      ],
+      "answer": 1,
+      "explanation": "Uygurlar yerleşik yaşama geçen ilk Türk topluluğu olarak bilinir."
+    },
+    {
+      "id": "ags-tar-ek-004",
+      "category": "İslamiyet Öncesi Türk Tarihi",
+      "question": "Kavimler Göçü'nün Avrupa'daki sonuçlarından biri hangisidir?",
+      "options": [
+        "İslamiyet'in doğması",
+        "Haçlı Seferleri",
+        "Feodalitenin güçlenmesi",
+        "Roma'nın birleşmesi"
+      ],
+      "answer": 2,
+      "explanation": "Kavimler Göçü Avrupa'da siyasi yapıyı değiştirmiş ve feodalitenin güçlenmesine zemin hazırlamıştır."
+    },
+    {
+      "id": "ags-tar-ek-005",
+      "category": "İslamiyet Öncesi Türk Tarihi",
+      "question": "Türklerde hükümdarlık yetkisinin hanedan üyeleri arasında paylaşılabilmesi hangi anlayışla ilgilidir?",
+      "options": [
+        "Devşirme",
+        "İkta",
+        "Tımar",
+        "Ülüş anlayışı"
+      ],
+      "answer": 3,
+      "explanation": "Ülüş anlayışı hanedan üyelerinin yönetim ve gelir paylaşımında hak sahibi sayılmasıyla ilişkilidir."
+    },
+    {
+      "id": "ags-tar-ek-006",
+      "category": "Türk-İslam Tarihi",
+      "question": "Büyük Selçuklu Devleti'nin en güçlü dönemi hangi hükümdar zamanındadır?",
+      "options": [
+        "Melikşah",
+        "Tuğrul Bey",
+        "Sencer",
+        "Çağrı Bey"
+      ],
+      "answer": 0,
+      "explanation": "Melikşah dönemi Büyük Selçukluların en güçlü dönemidir."
+    },
+    {
+      "id": "ags-tar-ek-007",
+      "category": "Türk-İslam Tarihi",
+      "question": "Nizamiye medreselerini kurduran ünlü Selçuklu veziri kimdir?",
+      "options": [
+        "Koçi Bey",
+        "Nizamülmülk",
+        "Tonyukuk",
+        "Piri Reis"
+      ],
+      "answer": 1,
+      "explanation": "Nizamiye medreseleri Nizamülmülk tarafından kurdurulmuştur."
+    },
+    {
+      "id": "ags-tar-ek-008",
+      "category": "Türk-İslam Tarihi",
+      "question": "Atabetü'l-Hakayık adlı eserin yazarı kimdir?",
+      "options": [
+        "Yusuf Has Hacip",
+        "Ahmet Yesevi",
+        "Edip Ahmet Yükneki",
+        "Kaşgarlı Mahmud"
+      ],
+      "answer": 2,
+      "explanation": "Atabetü'l-Hakayık, Edip Ahmet Yükneki'nin eseridir."
+    },
+    {
+      "id": "ags-tar-ek-009",
+      "category": "Türk-İslam Tarihi",
+      "question": "Divan-ı Hikmet adlı eser kime aittir?",
+      "options": [
+        "Yunus Emre",
+        "Mevlana",
+        "Hacı Bektaş Veli",
+        "Ahmet Yesevi"
+      ],
+      "answer": 3,
+      "explanation": "Divan-ı Hikmet, Ahmet Yesevi'nin hikmetlerinden oluşur."
+    },
+    {
+      "id": "ags-tar-ek-010",
+      "category": "Türk-İslam Tarihi",
+      "question": "Büyük Selçuklularda ikta sisteminin temel amaçlarından biri hangisidir?",
+      "options": [
+        "Asker yetiştirmek ve üretimi sürdürmek",
+        "Deniz ticaretini yönetmek",
+        "Veraseti kaldırmak",
+        "Loncaları denetlemek"
+      ],
+      "answer": 0,
+      "explanation": "İkta sistemi üretimi ve asker yetiştirilmesini desteklemiştir."
+    },
+    {
+      "id": "ags-tar-ek-011",
+      "category": "Osmanlı Tarihi",
+      "question": "Osmanlı Devleti'nde ilk düzenli yaya ve müsellem ordusu hangi hükümdar döneminde kurulmuştur?",
+      "options": [
+        "Yıldırım Bayezid",
+        "Orhan Bey",
+        "Osman Bey",
+        "I. Murad"
+      ],
+      "answer": 1,
+      "explanation": "Yaya ve müsellem teşkilatı Orhan Bey döneminde kurulmuştur."
+    },
+    {
+      "id": "ags-tar-ek-012",
+      "category": "Osmanlı Tarihi",
+      "question": "Osmanlıların Rumeli'deki ilk önemli askerî üssü olan kale hangisidir?",
+      "options": [
+        "Rumeli Hisarı",
+        "Anadolu Hisarı",
+        "Çimpe Kalesi",
+        "Kilitbahir"
+      ],
+      "answer": 2,
+      "explanation": "Çimpe Kalesi, Osmanlıların Rumeli'deki ilk önemli askerî üssüdür."
+    },
+    {
+      "id": "ags-tar-ek-013",
+      "category": "Osmanlı Tarihi",
+      "question": "Yeniçeri Ocağı hangi askerî sınıfa bağlıdır?",
+      "options": [
+        "Eyalet askerleri",
+        "Akıncılar",
+        "Tımarlı sipahiler",
+        "Kapıkulu ocakları"
+      ],
+      "answer": 3,
+      "explanation": "Yeniçeriler merkezde padişaha bağlı Kapıkulu piyadeleridir."
+    },
+    {
+      "id": "ags-tar-ek-014",
+      "category": "Osmanlı Tarihi",
+      "question": "Tımar sisteminde dirlik gelirlerinin temel askerî karşılığı nedir?",
+      "options": [
+        "Cebelü yetiştirmek",
+        "Donanma kurmak",
+        "Medrese açmak",
+        "Elçi yetiştirmek"
+      ],
+      "answer": 0,
+      "explanation": "Tımar sahipleri gelirleri karşılığında cebelü adı verilen atlı askerler yetiştirirdi."
+    },
+    {
+      "id": "ags-tar-ek-015",
+      "category": "Osmanlı Tarihi",
+      "question": "Osmanlı maliyesinden sorumlu Divan-ı Hümayun görevlisi kimdir?",
+      "options": [
+        "Reisülküttap",
+        "Defterdar",
+        "Nişancı",
+        "Kazasker"
+      ],
+      "answer": 1,
+      "explanation": "Defterdar devletin gelir ve giderlerinden sorumluydu."
+    },
+    {
+      "id": "ags-tar-ek-016",
+      "category": "Osmanlı Tarihi",
+      "question": "Osmanlı donanmasının en yetkili komutanına verilen unvan hangisidir?",
+      "options": [
+        "Kazasker",
+        "Defterdar",
+        "Kaptanıderya",
+        "Reisülküttap"
+      ],
+      "answer": 2,
+      "explanation": "Kaptanıderya Osmanlı donanmasının başkomutanıdır."
+    },
+    {
+      "id": "ags-tar-ek-017",
+      "category": "Osmanlı Tarihi",
+      "question": "Sened-i İttifak hangi padişah döneminde imzalanmıştır?",
+      "options": [
+        "III. Selim",
+        "II. Abdülhamit",
+        "Abdülmecid",
+        "II. Mahmut"
+      ],
+      "answer": 3,
+      "explanation": "Sened-i İttifak 1808'de II. Mahmut döneminde imzalanmıştır."
+    },
+    {
+      "id": "ags-tar-ek-018",
+      "category": "Osmanlı Tarihi",
+      "question": "Tanzimat Fermanı hangi yıl ilan edilmiştir?",
+      "options": [
+        "1839",
+        "1808",
+        "1856",
+        "1876"
+      ],
+      "answer": 0,
+      "explanation": "Tanzimat Fermanı 1839'da ilan edilmiştir."
+    },
+    {
+      "id": "ags-tar-ek-019",
+      "category": "Osmanlı Tarihi",
+      "question": "Islahat Fermanı hangi yıl ilan edilmiştir?",
+      "options": [
+        "1908",
+        "1856",
+        "1839",
+        "1876"
+      ],
+      "answer": 1,
+      "explanation": "Islahat Fermanı 1856'da ilan edilmiştir."
+    },
+    {
+      "id": "ags-tar-ek-020",
+      "category": "Osmanlı Tarihi",
+      "question": "II. Meşrutiyet hangi yıl ilan edilmiştir?",
+      "options": [
+        "1909",
+        "1913",
+        "1908",
+        "1876"
+      ],
+      "answer": 2,
+      "explanation": "II. Meşrutiyet 1908'de ilan edilmiştir."
+    },
+    {
+      "id": "ags-tar-ek-021",
+      "category": "İnkılap Tarihi ve Atatürkçülük",
+      "question": "Mustafa Kemal'in askerî ataşelik yaptığı şehir hangisidir?",
+      "options": [
+        "Şam",
+        "Selanik",
+        "Manastır",
+        "Sofya"
+      ],
+      "answer": 3,
+      "explanation": "Mustafa Kemal 1913-1915 arasında Sofya'da askerî ataşe olarak görev yaptı."
+    },
+    {
+      "id": "ags-tar-ek-022",
+      "category": "İnkılap Tarihi ve Atatürkçülük",
+      "question": "Mustafa Kemal'in ilk görev yeri olarak atandığı şehir hangisidir?",
+      "options": [
+        "Şam",
+        "Sofya",
+        "İstanbul",
+        "Erzurum"
+      ],
+      "answer": 0,
+      "explanation": "Mustafa Kemal kurmay yüzbaşı olarak Şam'daki 5. Ordu emrine atanmıştır."
+    },
+    {
+      "id": "ags-tar-ek-023",
+      "category": "İnkılap Tarihi ve Atatürkçülük",
+      "question": "Trablusgarp Savaşı hangi devletler arasında yapılmıştır?",
+      "options": [
+        "Osmanlı ve İngiltere",
+        "Osmanlı ve İtalya",
+        "Osmanlı ve Yunanistan",
+        "Osmanlı ve Rusya"
+      ],
+      "answer": 1,
+      "explanation": "1911-1912 Trablusgarp Savaşı Osmanlı Devleti ile İtalya arasında yapılmıştır."
+    },
+    {
+      "id": "ags-tar-ek-024",
+      "category": "İnkılap Tarihi ve Atatürkçülük",
+      "question": "Mondros Ateşkes Antlaşması hangi tarihte imzalanmıştır?",
+      "options": [
+        "19 Mayıs 1919",
+        "10 Ağustos 1920",
+        "30 Ekim 1918",
+        "24 Temmuz 1923"
+      ],
+      "answer": 2,
+      "explanation": "Mondros Ateşkes Antlaşması 30 Ekim 1918'de imzalanmıştır."
+    },
+    {
+      "id": "ags-tar-ek-025",
+      "category": "İnkılap Tarihi ve Atatürkçülük",
+      "question": "İstiklal Marşı hangi tarihte kabul edilmiştir?",
+      "options": [
+        "23 Nisan 1920",
+        "29 Ekim 1923",
+        "24 Temmuz 1923",
+        "12 Mart 1921"
+      ],
+      "answer": 3,
+      "explanation": "İstiklal Marşı 12 Mart 1921'de TBMM tarafından kabul edilmiştir."
+    },
+    {
+      "id": "ags-tar-ek-026",
+      "category": "İnkılap Tarihi ve Atatürkçülük",
+      "question": "Başkomutanlık Meydan Muharebesi hangi tarihte kazanılmıştır?",
+      "options": [
+        "30 Ağustos 1922",
+        "26 Ağustos 1922",
+        "9 Eylül 1922",
+        "11 Ekim 1922"
+      ],
+      "answer": 0,
+      "explanation": "Başkomutanlık Meydan Muharebesi 30 Ağustos 1922'de kazanılmıştır."
+    },
+    {
+      "id": "ags-tar-ek-027",
+      "category": "İnkılap Tarihi ve Atatürkçülük",
+      "question": "Türk Medeni Kanunu hangi ülkeden örnek alınmıştır?",
+      "options": [
+        "İtalya",
+        "İsviçre",
+        "Almanya",
+        "Fransa"
+      ],
+      "answer": 1,
+      "explanation": "Türk Medeni Kanunu 1926'da İsviçre Medeni Kanunu örnek alınarak kabul edilmiştir."
+    },
+    {
+      "id": "ags-tar-ek-028",
+      "category": "Çağdaş Türk ve Dünya Tarihi",
+      "question": "Berlin Duvarı hangi yıl yıkılmıştır?",
+      "options": [
+        "1949",
+        "1991",
+        "1989",
+        "1961"
+      ],
+      "answer": 2,
+      "explanation": "Berlin Duvarı 1989'da yıkılmıştır."
+    },
+    {
+      "id": "ags-tar-ek-029",
+      "category": "Çağdaş Türk ve Dünya Tarihi",
+      "question": "Sovyetler Birliği hangi yıl dağılmıştır?",
+      "options": [
+        "1989",
+        "1945",
+        "1955",
+        "1991"
+      ],
+      "answer": 3,
+      "explanation": "Sovyetler Birliği 1991'de dağılmıştır."
     }
   ]
 }
