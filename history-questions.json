@@ -857,6 +857,136 @@
       ],
       "answer": 3,
       "explanation": "Sovyetler Birliği 1991'de dağılmıştır."
+    },
+    {
+      "id": "ags-tar-ek-030",
+      "category": "İslamiyet Öncesi Türk Tarihi",
+      "question": "Orhun Yazıtları hangi Türk devleti dönemine aittir?",
+      "options": [
+        "Uygur Devleti",
+        "II. Göktürk Devleti",
+        "Asya Hun Devleti",
+        "Avar Kağanlığı"
+      ],
+      "answer": 1,
+      "explanation": "Orhun Yazıtları, II. Göktürk Devleti döneminde dikilmiştir."
+    },
+    {
+      "id": "ags-tar-ek-031",
+      "category": "İslamiyet Öncesi Türk Tarihi",
+      "question": "Türk tarihinin bilinen ilk yazılı antlaşması olarak kabul edilen Kadeş Antlaşması hangi iki devlet arasında yapılmıştır?",
+      "options": [
+        "Hititler-Mısırlılar",
+        "Urartular-Asurlular",
+        "Frigler-Lidyalılar",
+        "Roma-Partlar"
+      ],
+      "answer": 0,
+      "explanation": "Kadeş Antlaşması, Hititler ile Mısırlılar arasında yapılmıştır."
+    },
+    {
+      "id": "ags-tar-ek-032",
+      "category": "Türk-İslam Tarihi",
+      "question": "Karahanlılarda resmî yazışmalarda ve edebî eserlerde yaygın olarak kullanılan dil hangisidir?",
+      "options": [
+        "Arapça",
+        "Farsça",
+        "Hakaniye Türkçesi",
+        "Soğdca"
+      ],
+      "answer": 2,
+      "explanation": "Karahanlı Türkçesi olarak da bilinen Hakaniye Türkçesi kullanılmıştır."
+    },
+    {
+      "id": "ags-tar-ek-033",
+      "category": "Türk-İslam Tarihi",
+      "question": "Büyük Selçuklu Devleti'nin kuruluşunu simgeleyen Dandanakan Savaşı hangi yıl yapılmıştır?",
+      "options": [
+        "1040",
+        "1071",
+        "1077",
+        "1157"
+      ],
+      "answer": 0,
+      "explanation": "Dandanakan Savaşı 1040 yılında Gazneliler ile Selçuklular arasında yapılmıştır."
+    },
+    {
+      "id": "ags-tar-ek-034",
+      "category": "Osmanlı Tarihi",
+      "question": "Osmanlı Devleti'nde ilk düzenli ordu teşkilatı hangi padişah döneminde kurulmuştur?",
+      "options": [
+        "Osman Bey",
+        "Orhan Bey",
+        "I. Murad",
+        "Yıldırım Bayezid"
+      ],
+      "answer": 1,
+      "explanation": "Yaya ve müsellem adı verilen ilk düzenli birlikler Orhan Bey döneminde kurulmuştur."
+    },
+    {
+      "id": "ags-tar-ek-035",
+      "category": "Osmanlı Tarihi",
+      "question": "Osmanlı Devleti'nde ilk altın para hangi padişah döneminde bastırılmıştır?",
+      "options": [
+        "I. Murad",
+        "Fatih Sultan Mehmet",
+        "II. Bayezid",
+        "Yavuz Sultan Selim"
+      ],
+      "answer": 1,
+      "explanation": "İlk Osmanlı altın parası Fatih Sultan Mehmet döneminde bastırılmıştır."
+    },
+    {
+      "id": "ags-tar-ek-036",
+      "category": "Osmanlı Tarihi",
+      "question": "Karlofça Antlaşması hangi yıl imzalanmıştır?",
+      "options": [
+        "1533",
+        "1606",
+        "1699",
+        "1718"
+      ],
+      "answer": 2,
+      "explanation": "1699 Karlofça Antlaşması ile Osmanlı Devleti batıda büyük ölçüde toprak kaybetmiştir."
+    },
+    {
+      "id": "ags-tar-ek-037",
+      "category": "Osmanlı Kültür ve Medeniyeti",
+      "question": "Osmanlı Devleti'nde padişahın tuğrasını çekmekle görevli divan görevlisi kimdir?",
+      "options": [
+        "Nişancı",
+        "Defterdar",
+        "Kazasker",
+        "Reisülküttap"
+      ],
+      "answer": 0,
+      "explanation": "Nişancı, padişahın tuğrasını çekmek ve kanunname işlemleriyle ilgilenmekle görevliydi."
+    },
+    {
+      "id": "ags-tar-ek-038",
+      "category": "Millî Mücadele",
+      "question": "Amasya Genelgesi hangi tarihte yayımlanmıştır?",
+      "options": [
+        "19 Mayıs 1919",
+        "22 Haziran 1919",
+        "23 Temmuz 1919",
+        "4 Eylül 1919"
+      ],
+      "answer": 1,
+      "explanation": "Amasya Genelgesi 22 Haziran 1919'da yayımlanmıştır."
+    },
+    {
+      "id": "ags-tar-ek-039",
+      "category": "Atatürk İlke ve İnkılapları",
+      "question": "Türkiye Cumhuriyeti'nin ilk anayasası olan Teşkilat-ı Esasiye Kanunu hangi yıl kabul edilmiştir?",
+      "options": [
+        "1920",
+        "1921",
+        "1924",
+        "1928"
+      ],
+      "answer": 1,
+      "explanation": "1921 Anayasası, Teşkilat-ı Esasiye Kanunu adıyla 20 Ocak 1921'de kabul edilmiştir."
     }
   ]
 }
