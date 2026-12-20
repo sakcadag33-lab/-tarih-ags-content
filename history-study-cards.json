@@ -1,0 +1,354 @@
+{
+  "cards": [
+    {
+      "category": "İslamiyet Öncesi Türk Tarihi",
+      "title": "Kut ve töre",
+      "visual": "☀️ Gök Tanrı → 👑 Kut → 🏛️ Hükümdarlık",
+      "body": "Kut, hükümdara yönetme yetkisinin Gök Tanrı tarafından verildiği inancıdır. Töre ise toplumsal düzeni sağlayan yazısız hukuk kurallarıdır; hükümdar da töreye uymakla yükümlüdür.",
+      "remember": "Kut = yönetme yetkisi; töre = hukuk düzeni."
+    },
+    {
+      "category": "İslamiyet Öncesi Türk Tarihi",
+      "title": "Kurultay",
+      "visual": "👑 Hükümdar + 🏛️ Devlet ileri gelenleri",
+      "body": "Kurultay (toy), devlet işlerinin görüşüldüğü danışma meclisidir. Hükümdar kararlarında kurultayın görüşlerinden yararlanırdı.",
+      "remember": "Kurultay karar organından çok danışma meclisidir."
+    },
+    {
+      "category": "İslamiyet Öncesi Türk Tarihi",
+      "title": "Kök Türkler",
+      "visual": "📅 552 → Bumin Kağan → I. Kök Türk",
+      "body": "Bumin Kağan 552'de I. Kök Türk Devleti'ni kurdu. Türk adını devlet adı olarak kullanan ilk Türk devletidir. II. Kök Türk Devleti 682'de Kutluk Kağan tarafından kuruldu.",
+      "remember": "552 kuruluş; Bumin Kağan."
+    },
+    {
+      "category": "İslamiyet Öncesi Türk Tarihi",
+      "title": "Orhun Yazıtları",
+      "visual": "🪨 Bilge Kağan • Kül Tigin • Tonyukuk",
+      "body": "8. yüzyılda dikilen Orhun Yazıtları, Türk dili ve tarihi açısından temel yazılı kaynaklardandır. Devlet yönetimi, bağımsızlık, birlik ve halka öğütler içerir.",
+      "remember": "Yazıtlar: Bilge Kağan, Kül Tigin ve Tonyukuk."
+    },
+    {
+      "category": "Türk-İslam Tarihi",
+      "title": "İlk Türk-İslam eserleri",
+      "visual": "📘 Kutadgu Bilig | 📗 Divânu Lügati't-Türk | 📙 Atabetü'l-Hakayık",
+      "body": "Kutadgu Bilig: Yusuf Has Hacip, devlet yönetimi. Divânu Lügati't-Türk: Kaşgarlı Mahmud, Türkçe söz varlığı. Atabetü'l-Hakayık: Edip Ahmet Yükneki, ahlaki öğütler.",
+      "remember": "Yazar-eser eşleştirmelerini birlikte öğren."
+    },
+    {
+      "category": "Türk-İslam Tarihi",
+      "title": "Selçuklu dönüm noktaları",
+      "visual": "1040 Dandanakan → 1071 Malazgirt",
+      "body": "1040 Dandanakan Savaşı, Büyük Selçuklu Devleti'nin bağımsızlığını pekiştirdi. 1071 Malazgirt Zaferi Anadolu'ya Türk göçlerini ve fetihlerini hızlandırdı.",
+      "remember": "1040 = Dandanakan; 1071 = Malazgirt."
+    },
+    {
+      "category": "Osmanlı Tarihi",
+      "title": "Rumeli'ye geçiş",
+      "visual": "Orhan Bey → 1353 Çimpe Kalesi → Rumeli",
+      "body": "Orhan Bey döneminde Çimpe Kalesi'nin alınması, Osmanlıların Rumeli'de kalıcı biçimde tutunmasının ilk önemli adımıdır.",
+      "remember": "Çimpe Kalesi, Rumeli'ye geçişle ilişkilidir."
+    },
+    {
+      "category": "Osmanlı Tarihi",
+      "title": "Fetret Devri",
+      "visual": "1402 Ankara Savaşı → Taht mücadeleleri → 1413",
+      "body": "Yıldırım Bayezid'in Timur'a yenilmesiyle şehzadeler arasında taht mücadeleleri başladı. 1402-1413 arasındaki döneme Fetret Devri denir.",
+      "remember": "Fetret Devri: 1402-1413."
+    },
+    {
+      "category": "Osmanlı Tarihi",
+      "title": "Tımar sistemi",
+      "visual": "🌾 Dirlik geliri → 🐎 Sipahi → 🛡️ Cebelü",
+      "body": "Devlet bazı vergi gelirlerini hizmet karşılığında tımarlı sipahilere bırakırdı. Sipahiler gelirleri oranında cebelü adı verilen atlı asker yetiştirirdi.",
+      "remember": "Tımar, taşrada asker yetiştirme ve düzeni sürdürme işlevi görür."
+    },
+    {
+      "category": "Osmanlı Tarihi",
+      "title": "Yenileşme kronolojisi",
+      "visual": "1808 Sened-i İttifak → 1839 Tanzimat → 1856 Islahat → 1876 Kanun-ı Esasi",
+      "body": "Sened-i İttifak ayanlarla yapıldı. Tanzimat ve Islahat fermanları yenileşme düzenlemeleridir. Kanun-ı Esasi 1876'da ilan edilerek anayasal yönetime geçildi.",
+      "remember": "Tarihleri belgelerin temel özellikleriyle eşleştir."
+    },
+    {
+      "category": "İnkılap Tarihi ve Atatürkçülük",
+      "title": "Millî Mücadele kronolojisi",
+      "visual": "19 Mayıs 1919 → 23 Nisan 1920 → 30 Ağustos 1922 → 24 Temmuz 1923",
+      "body": "Mustafa Kemal'in Samsun'a çıkışı, TBMM'nin açılması, Büyük Taarruz zaferi ve Lozan Antlaşması Millî Mücadele'nin temel dönüm noktalarıdır.",
+      "remember": "Samsun – TBMM – Büyük Taarruz – Lozan sırası."
+    },
+    {
+      "category": "İnkılap Tarihi ve Atatürkçülük",
+      "title": "Cumhuriyet reformları",
+      "visual": "3 Mart 1924 → Eğitimde birlik ve halifeliğin kaldırılması",
+      "body": "3 Mart 1924'te halifelik kaldırıldı ve Tevhid-i Tedrisat Kanunu kabul edildi. Eğitim kurumlarının tek çatı altında toplanması hedeflendi. Yeni Türk harfleri 1928'de kabul edildi.",
+      "remember": "3 Mart 1924: Halifelik + Tevhid-i Tedrisat."
+    },
+    {
+      "category": "Çağdaş Türk ve Dünya Tarihi",
+      "title": "Soğuk Savaş ve NATO",
+      "visual": "1947 Truman → 1948 Marshall → 1949 NATO → 1952 Türkiye",
+      "body": "II. Dünya Savaşı sonrasında iki kutuplu dünya düzeni oluştu. Truman Doktrini ve Marshall Planı Batı Bloku'yla yakınlaşmayı destekledi. NATO 1949'da kuruldu; Türkiye 1952'de üye oldu.",
+      "remember": "NATO 1949; Türkiye'nin üyeliği 1952."
+    },
+    {
+      "category": "İslamiyet Öncesi Türk Tarihi",
+      "title": "Asya Hun Devleti",
+      "visual": "🧠 Asya Hun Devleti → 📌 temel bilgi",
+      "body": "Asya Hun Devleti'nin bilinen ilk hükümdarı Teoman'dır; Mete Han döneminde devlet güçlenmiştir.",
+      "remember": "Teoman = ilk bilinen hükümdar; Mete = güçlenme."
+    },
+    {
+      "category": "İslamiyet Öncesi Türk Tarihi",
+      "title": "Mete Han ve onlu sistem",
+      "visual": "🧠 Mete Han ve onlu sistem → 📌 temel bilgi",
+      "body": "Mete Han'ın askerî teşkilatlanmada onlu sistemi geliştirdiği kabul edilir; ordu on, yüz, bin ve on binlik birimlere ayrılır.",
+      "remember": "Onlu sistem = 10, 100, 1.000, 10.000."
+    },
+    {
+      "category": "İslamiyet Öncesi Türk Tarihi",
+      "title": "Uygur başkenti",
+      "visual": "🧠 Uygur başkenti → 📌 temel bilgi",
+      "body": "Uygurların önemli başkentlerinden Ordu-Balık, Karabalgasun adıyla da bilinir.",
+      "remember": "Ordu-Balık = Karabalgasun."
+    },
+    {
+      "category": "İslamiyet Öncesi Türk Tarihi",
+      "title": "Töre",
+      "visual": "🧠 Töre → 📌 temel bilgi",
+      "body": "Töre, yazılı olmayan hukuk kurallarıdır; hükümdar dahil toplumun tüm kesimleri töreye bağlıdır.",
+      "remember": "Töre = yazısız hukuk."
+    },
+    {
+      "category": "Türk-İslam Tarihi",
+      "title": "Talas Savaşı",
+      "visual": "🧠 Talas Savaşı → 📌 temel bilgi",
+      "body": "751 Talas Savaşı'nda Abbasiler ve Karluklar Çin'e karşı mücadele etti; savaş Türklerin İslamiyet'i tanımasını hızlandırdı.",
+      "remember": "751 = Talas."
+    },
+    {
+      "category": "Türk-İslam Tarihi",
+      "title": "Gazneli Mahmut",
+      "visual": "🧠 Gazneli Mahmut → 📌 temel bilgi",
+      "body": "Gazneli Mahmut Hindistan'a seferleriyle tanınır ve sultan unvanını kullanan ilk Türk hükümdarı olarak anılır.",
+      "remember": "Gazneli Mahmut = Hindistan seferleri."
+    },
+    {
+      "category": "Türk-İslam Tarihi",
+      "title": "Dandanakan Savaşı",
+      "visual": "🧠 Dandanakan Savaşı → 📌 temel bilgi",
+      "body": "1040 Dandanakan Savaşı'nın ardından Büyük Selçuklu Devleti bağımsızlığını kesin biçimde ortaya koydu.",
+      "remember": "1040 = Dandanakan."
+    },
+    {
+      "category": "Türk-İslam Tarihi",
+      "title": "Malazgirt Savaşı",
+      "visual": "🧠 Malazgirt Savaşı → 📌 temel bilgi",
+      "body": "1071 Malazgirt Zaferi'nde Alp Arslan, Bizans İmparatoru Romen Diyojen'i mağlup etti.",
+      "remember": "1071 = Alp Arslan ve Malazgirt."
+    },
+    {
+      "category": "Türk-İslam Tarihi",
+      "title": "Kutadgu Bilig",
+      "visual": "🧠 Kutadgu Bilig → 📌 temel bilgi",
+      "body": "Kutadgu Bilig, Yusuf Has Hacip tarafından yazılmış siyasetname niteliğinde bir eserdir.",
+      "remember": "Kutadgu Bilig = Yusuf Has Hacip."
+    },
+    {
+      "category": "Türk-İslam Tarihi",
+      "title": "Divânu Lügati't-Türk",
+      "visual": "🧠 Divânu Lügati't-Türk → 📌 temel bilgi",
+      "body": "Kaşgarlı Mahmud'un eseri, Türkçenin söz varlığını Araplara tanıtmak amacıyla hazırlanmış önemli bir sözlüktür.",
+      "remember": "Divânu Lügati't-Türk = Kaşgarlı Mahmud."
+    },
+    {
+      "category": "Osmanlı Tarihi",
+      "title": "Osmanlı'nın ilk merkezi",
+      "visual": "🧠 Osmanlı'nın ilk merkezi → 📌 temel bilgi",
+      "body": "Osmanlı Beyliği'nin ilk merkezi Söğüt'tür; Bursa'nın fethiyle şehir başkent yapılmıştır.",
+      "remember": "İlk merkez Söğüt; başkent Bursa."
+    },
+    {
+      "category": "Osmanlı Tarihi",
+      "title": "İlk Osmanlı medresesi",
+      "visual": "🧠 İlk Osmanlı medresesi → 📌 temel bilgi",
+      "body": "Osmanlı Devleti'ndeki ilk medrese, Orhan Bey döneminde İznik'te açılmıştır.",
+      "remember": "İlk medrese = İznik, Orhan Bey."
+    },
+    {
+      "category": "Osmanlı Tarihi",
+      "title": "Edirne'nin başkent oluşu",
+      "visual": "🧠 Edirne'nin başkent oluşu → 📌 temel bilgi",
+      "body": "Edirne, I. Murad döneminde fethedilmiş ve Osmanlı başkentlerinden biri olmuştur.",
+      "remember": "Edirne = I. Murad dönemi."
+    },
+    {
+      "category": "Osmanlı Tarihi",
+      "title": "Ankara Savaşı",
+      "visual": "🧠 Ankara Savaşı → 📌 temel bilgi",
+      "body": "1402 Ankara Savaşı'nda Yıldırım Bayezid, Timur'a yenildi; bu gelişme Fetret Devri'ni başlattı.",
+      "remember": "1402 = Ankara; ardından Fetret."
+    },
+    {
+      "category": "Osmanlı Tarihi",
+      "title": "İstanbul'un fethi",
+      "visual": "🧠 İstanbul'un fethi → 📌 temel bilgi",
+      "body": "İstanbul, II. Mehmet tarafından 29 Mayıs 1453'te fethedildi.",
+      "remember": "1453 = II. Mehmet."
+    },
+    {
+      "category": "Osmanlı Tarihi",
+      "title": "Çaldıran Savaşı",
+      "visual": "🧠 Çaldıran Savaşı → 📌 temel bilgi",
+      "body": "1514 Çaldıran Savaşı'nda Yavuz Sultan Selim, Safevi hükümdarı Şah İsmail'i mağlup etti.",
+      "remember": "1514 = Çaldıran."
+    },
+    {
+      "category": "Osmanlı Tarihi",
+      "title": "Ridaniye Savaşı",
+      "visual": "🧠 Ridaniye Savaşı → 📌 temel bilgi",
+      "body": "1517 Ridaniye Savaşı sonucunda Memlük Devleti yıkıldı ve Mısır Osmanlı hâkimiyetine girdi.",
+      "remember": "1517 = Ridaniye."
+    },
+    {
+      "category": "Osmanlı Tarihi",
+      "title": "Lale Devri",
+      "visual": "🧠 Lale Devri → 📌 temel bilgi",
+      "body": "1718 Pasarofça Antlaşması ile başlayıp 1730 Patrona Halil İsyanı ile sona eren dönem Lale Devri'dir.",
+      "remember": "1718 Pasarofça – 1730 isyan."
+    },
+    {
+      "category": "Osmanlı Tarihi",
+      "title": "İlk Türk matbaası",
+      "visual": "🧠 İlk Türk matbaası → 📌 temel bilgi",
+      "body": "İbrahim Müteferrika ve Sait Efendi'nin kurduğu ilk Türk matbaası 1727'de faaliyete geçti.",
+      "remember": "1727 = Müteferrika matbaası."
+    },
+    {
+      "category": "İnkılap Tarihi ve Atatürkçülük",
+      "title": "Amasya Genelgesi",
+      "visual": "🧠 Amasya Genelgesi → 📌 temel bilgi",
+      "body": "Amasya Genelgesi, kurtuluşun milletin azim ve kararıyla sağlanacağını vurguladı.",
+      "remember": "Kurtuluşun öznesi millettir."
+    },
+    {
+      "category": "İnkılap Tarihi ve Atatürkçülük",
+      "title": "Erzurum Kongresi",
+      "visual": "🧠 Erzurum Kongresi → 📌 temel bilgi",
+      "body": "Erzurum Kongresi'nde millî sınırlar içinde vatanın bir bütün olduğu ve parçalanamayacağı kararı alındı.",
+      "remember": "Vatan bir bütündür, parçalanamaz."
+    },
+    {
+      "category": "İnkılap Tarihi ve Atatürkçülük",
+      "title": "Sivas Kongresi",
+      "visual": "🧠 Sivas Kongresi → 📌 temel bilgi",
+      "body": "Sivas Kongresi'nde millî cemiyetler Anadolu ve Rumeli Müdafaa-i Hukuk Cemiyeti adı altında birleştirildi.",
+      "remember": "Sivas = cemiyetlerin birleştirilmesi."
+    },
+    {
+      "category": "İnkılap Tarihi ve Atatürkçülük",
+      "title": "TBMM'nin açılması",
+      "visual": "🧠 TBMM'nin açılması → 📌 temel bilgi",
+      "body": "Türkiye Büyük Millet Meclisi 23 Nisan 1920'de Ankara'da açıldı.",
+      "remember": "23 Nisan 1920 = TBMM."
+    },
+    {
+      "category": "İnkılap Tarihi ve Atatürkçülük",
+      "title": "Lozan Antlaşması",
+      "visual": "🧠 Lozan Antlaşması → 📌 temel bilgi",
+      "body": "Lozan Barış Antlaşması 24 Temmuz 1923'te imzalandı; yeni Türk devletinin tanınmasında belirleyici oldu.",
+      "remember": "24 Temmuz 1923 = Lozan."
+    },
+    {
+      "category": "İnkılap Tarihi ve Atatürkçülük",
+      "title": "Saltanatın kaldırılması",
+      "visual": "🧠 Saltanatın kaldırılması → 📌 temel bilgi",
+      "body": "Saltanat 1 Kasım 1922'de kaldırıldı.",
+      "remember": "1 Kasım 1922 = saltanatın kaldırılması."
+    },
+    {
+      "category": "İnkılap Tarihi ve Atatürkçülük",
+      "title": "Cumhuriyetin ilanı",
+      "visual": "🧠 Cumhuriyetin ilanı → 📌 temel bilgi",
+      "body": "Cumhuriyet 29 Ekim 1923'te ilan edildi ve Mustafa Kemal Atatürk ilk cumhurbaşkanı seçildi.",
+      "remember": "29 Ekim 1923 = Cumhuriyet."
+    },
+    {
+      "category": "İnkılap Tarihi ve Atatürkçülük",
+      "title": "Halifeliğin kaldırılması",
+      "visual": "🧠 Halifeliğin kaldırılması → 📌 temel bilgi",
+      "body": "Halifelik 3 Mart 1924'te kaldırıldı; aynı gün Tevhid-i Tedrisat Kanunu kabul edildi.",
+      "remember": "3 Mart 1924 = halifelik ve eğitim birliği."
+    },
+    {
+      "category": "Çağdaş Türk ve Dünya Tarihi",
+      "title": "Birleşmiş Milletler",
+      "visual": "🧠 Birleşmiş Milletler → 📌 temel bilgi",
+      "body": "Birleşmiş Milletler, uluslararası barış ve güvenliği korumak amacıyla 1945'te kuruldu.",
+      "remember": "1945 = BM."
+    },
+    {
+      "category": "Çağdaş Türk ve Dünya Tarihi",
+      "title": "NATO'nun kuruluşu",
+      "visual": "🧠 NATO'nun kuruluşu → 📌 temel bilgi",
+      "body": "NATO 1949'da kuruldu; Türkiye 1952'de örgüte üye oldu.",
+      "remember": "NATO 1949; Türkiye 1952."
+    },
+    {
+      "category": "Çağdaş Türk ve Dünya Tarihi",
+      "title": "Truman Doktrini",
+      "visual": "🧠 Truman Doktrini → 📌 temel bilgi",
+      "body": "1947 Truman Doktrini, ABD'nin Sovyet yayılmasına karşı destek politikasını ortaya koydu.",
+      "remember": "1947 = Truman."
+    },
+    {
+      "category": "Çağdaş Türk ve Dünya Tarihi",
+      "title": "Marshall Planı",
+      "visual": "🧠 Marshall Planı → 📌 temel bilgi",
+      "body": "1948'de açıklanan Marshall Planı, Avrupa'nın ekonomik toparlanmasını desteklemeyi amaçladı.",
+      "remember": "1948 = Marshall."
+    },
+    {
+      "category": "Çağdaş Türk ve Dünya Tarihi",
+      "title": "Varşova Paktı",
+      "visual": "🧠 Varşova Paktı → 📌 temel bilgi",
+      "body": "Varşova Paktı, NATO'ya karşı Doğu Bloku ülkeleri tarafından 1955'te kuruldu.",
+      "remember": "1955 = Varşova Paktı."
+    },
+    {
+      "category": "Tarihî Coğrafya ve Medeniyetler",
+      "title": "Yazının icadı",
+      "visual": "🧠 Yazının icadı → 📌 temel bilgi",
+      "body": "Yazı, MÖ IV. binyılın sonlarında Mezopotamya'da Sümerler tarafından geliştirildi.",
+      "remember": "Yazı = Sümerler."
+    },
+    {
+      "category": "Tarihî Coğrafya ve Medeniyetler",
+      "title": "Hammurabi Kanunları",
+      "visual": "🧠 Hammurabi Kanunları → 📌 temel bilgi",
+      "body": "Babil kralı Hammurabi'nin kanunları, kısasa kısas anlayışıyla bilinir.",
+      "remember": "Hammurabi = kısasa kısas."
+    },
+    {
+      "category": "Tarihî Coğrafya ve Medeniyetler",
+      "title": "Nil Nehri ve Mısır",
+      "visual": "🧠 Nil Nehri ve Mısır → 📌 temel bilgi",
+      "body": "Antik Mısır uygarlığının ekonomik ve toplumsal yaşamında Nil Nehri belirleyici rol oynadı.",
+      "remember": "Mısır = Nil Nehri."
+    },
+    {
+      "category": "Tarihî Coğrafya ve Medeniyetler",
+      "title": "Fenikeliler",
+      "visual": "🧠 Fenikeliler → 📌 temel bilgi",
+      "body": "Fenikeliler, Akdeniz ticaretinde ve alfabenin gelişip yayılmasında etkili oldular.",
+      "remember": "Fenikeliler = deniz ticareti ve alfabe."
+    },
+    {
+      "category": "Tarihî Coğrafya ve Medeniyetler",
+      "title": "İyonlar",
+      "visual": "🧠 İyonlar → 📌 temel bilgi",
+      "body": "İyonya'da özgür düşünce ortamı, bilim ve felsefenin gelişmesine katkı sağladı.",
+      "remember": "İyonlar = bilim ve felsefe."
+    }
+  ]
+}
