@@ -987,6 +987,396 @@
       ],
       "answer": 1,
       "explanation": "1921 Anayasası, Teşkilat-ı Esasiye Kanunu adıyla 20 Ocak 1921'de kabul edilmiştir."
+    },
+    {
+      "id": "ags-tar-ek-040",
+      "category": "İslamiyet Öncesi Türk Tarihi",
+      "question": "Asya Hun Devleti'nin bilinen ilk hükümdarı kimdir?",
+      "options": [
+        "Mete Han",
+        "Teoman",
+        "Bumin Kağan",
+        "Attila"
+      ],
+      "answer": 1,
+      "explanation": "Çin kaynaklarında adı geçen ilk Hun hükümdarı Teoman'dır."
+    },
+    {
+      "id": "ags-tar-ek-041",
+      "category": "İslamiyet Öncesi Türk Tarihi",
+      "question": "Onlu askerî teşkilatı sistemli hâle getiren hükümdar kimdir?",
+      "options": [
+        "Attila",
+        "Bumin Kağan",
+        "Mete Han",
+        "Bilge Kağan"
+      ],
+      "answer": 2,
+      "explanation": "Mete Han, orduda onlu sistemi uygulayarak Türk askerî teşkilatına önemli katkı sağlamıştır."
+    },
+    {
+      "id": "ags-tar-ek-042",
+      "category": "İslamiyet Öncesi Türk Tarihi",
+      "question": "Uygurların yerleşik hayata geçmesinde etkili olan temel ekonomik faaliyet hangisidir?",
+      "options": [
+        "Deniz ticareti",
+        "Tarım ve ticaret",
+        "Balıkçılık",
+        "Madencilik"
+      ],
+      "answer": 1,
+      "explanation": "Tarım ve ticaretin gelişmesi Uygurlarda yerleşik yaşamı ve şehir kültürünü güçlendirmiştir."
+    },
+    {
+      "id": "ags-tar-ek-043",
+      "category": "İslamiyet Öncesi Türk Tarihi",
+      "question": "Türklerde hükümdarlık yetkisinin Gök Tanrı tarafından verildiği inancına ne ad verilir?",
+      "options": [
+        "Ülüş",
+        "Töre",
+        "Kut",
+        "Yuğ"
+      ],
+      "answer": 2,
+      "explanation": "Kut anlayışına göre hükümdara yönetme yetkisi Gök Tanrı tarafından verilirdi."
+    },
+    {
+      "id": "ags-tar-ek-044",
+      "category": "Türk-İslam Tarihi",
+      "question": "Gazneli Mahmut'a Hindistan seferleri sonucunda verilen unvan hangisidir?",
+      "options": [
+        "Sultan",
+        "Hakan",
+        "İskender-i Sani",
+        "Halife"
+      ],
+      "answer": 2,
+      "explanation": "Gazneli Mahmut, Hindistan seferleri nedeniyle İslam dünyasında İskender-i Sani unvanıyla anılmıştır."
+    },
+    {
+      "id": "ags-tar-ek-045",
+      "category": "Türk-İslam Tarihi",
+      "question": "Nizamiye Medreselerinin kurulmasında başlıca rol oynayan devlet adamı kimdir?",
+      "options": [
+        "Tuğrul Bey",
+        "Alp Arslan",
+        "Nizamülmülk",
+        "Melikşah"
+      ],
+      "answer": 2,
+      "explanation": "Büyük Selçuklu veziri Nizamülmülk, Nizamiye Medreselerinin teşkilatlanmasını sağlamıştır."
+    },
+    {
+      "id": "ags-tar-ek-046",
+      "category": "Türk-İslam Tarihi",
+      "question": "İlk Türk-İslam devletlerinde hükümdarın siyasi ve askerî işlerde yardımcısı olan görevli kimdir?",
+      "options": [
+        "Vezir",
+        "Kad hier",
+        "Subaşı",
+        "Muhtesip"
+      ],
+      "answer": 0,
+      "explanation": "Vezir, hükümdarın devlet yönetimindeki başlıca yardımcısıydı."
+    },
+    {
+      "id": "ags-tar-ek-047",
+      "category": "Türk-İslam Tarihi",
+      "question": "Divânü Lügati't-Türk'ün yazarı kimdir?",
+      "options": [
+        "Yusuf Has Hacip",
+        "Kaşgarlı Mahmut",
+        "Edip Ahmet Yükneki",
+        "Ahmet Yesevi"
+      ],
+      "answer": 1,
+      "explanation": "Eser, Kaşgarlı Mahmut tarafından Araplara Türkçe öğretmek ve Türkçenin zenginliğini göstermek amacıyla yazılmıştır."
+    },
+    {
+      "id": "ags-tar-ek-048",
+      "category": "Osmanlı Kuruluş Dönemi",
+      "question": "Osmanlı Beyliği'nin Bizans'a karşı kazandığı ilk önemli meydan savaşı hangisidir?",
+      "options": [
+        "Sırpsındığı",
+        "Koyunhisar",
+        "I. Kosova",
+        "Çirmen"
+      ],
+      "answer": 1,
+      "explanation": "1302 Koyunhisar (Bafeus) Savaşı, Osmanlı-Bizans mücadelesinde önemli bir erken dönem zaferidir."
+    },
+    {
+      "id": "ags-tar-ek-049",
+      "category": "Osmanlı Kuruluş Dönemi",
+      "question": "Osmanlı Devleti'nde Rumeli'ye geçişte üs olarak kullanılan ilk önemli toprak parçası hangisidir?",
+      "options": [
+        "Gelibolu",
+        "Çimpe Kalesi",
+        "Edirne",
+        "Selanik"
+      ],
+      "answer": 1,
+      "explanation": "Çimpe Kalesi, Orhan Bey döneminde Bizans'tan alınarak Rumeli fetihlerinde üs olarak kullanılmıştır."
+    },
+    {
+      "id": "ags-tar-ek-050",
+      "category": "Osmanlı Yükselme Dönemi",
+      "question": "İstanbul'un fethi hangi tarihte gerçekleşmiştir?",
+      "options": [
+        "29 Mayıs 1453",
+        "6 Nisan 1453",
+        "29 Mayıs 1452",
+        "15 Temmuz 1453"
+      ],
+      "answer": 0,
+      "explanation": "Fatih Sultan Mehmet, İstanbul'u 29 Mayıs 1453'te fethetmiştir."
+    },
+    {
+      "id": "ags-tar-ek-051",
+      "category": "Osmanlı Yükselme Dönemi",
+      "question": "Osmanlı Devleti'nin doğuda Safevilerle yaptığı ilk büyük savaş hangisidir?",
+      "options": [
+        "Turnadağ",
+        "Çaldıran",
+        "Mercidabık",
+        "Ridaniye"
+      ],
+      "answer": 1,
+      "explanation": "Yavuz Sultan Selim, 1514 Çaldıran Savaşı'nda Safevi hükümdarı Şah İsmail'i yenmiştir."
+    },
+    {
+      "id": "ags-tar-ek-052",
+      "category": "Osmanlı Yükselme Dönemi",
+      "question": "Mısır Seferi sonucunda Osmanlı Devleti'ne katılan kutsal emanetler hangi şehre getirilmiştir?",
+      "options": [
+        "Bursa",
+        "Edirne",
+        "İstanbul",
+        "Konya"
+      ],
+      "answer": 2,
+      "explanation": "Yavuz Sultan Selim'in Mısır Seferi sonrasında kutsal emanetler İstanbul'a getirilmiştir."
+    },
+    {
+      "id": "ags-tar-ek-053",
+      "category": "Osmanlı Duraklama ve Gerileme",
+      "question": "Osmanlı Devleti ile Avusturya arasında imzalanan Zitvatorok Antlaşması hangi yıl yapılmıştır?",
+      "options": [
+        "1533",
+        "1606",
+        "1699",
+        "1718"
+      ],
+      "answer": 1,
+      "explanation": "1606 Zitvatorok Antlaşması, Osmanlı-Avusturya ilişkilerinde diplomatik dengeleri değiştirmiştir."
+    },
+    {
+      "id": "ags-tar-ek-054",
+      "category": "Osmanlı Duraklama ve Gerileme",
+      "question": "Lale Devri hangi antlaşmayla başlamıştır?",
+      "options": [
+        "Karlofça",
+        "Pasarofça",
+        "Belgrad",
+        "Küçük Kaynarca"
+      ],
+      "answer": 1,
+      "explanation": "1718 Pasarofça Antlaşması sonrasında başlayan dönem Lale Devri olarak adlandırılır."
+    },
+    {
+      "id": "ags-tar-ek-055",
+      "category": "Osmanlı Kültür ve Medeniyeti",
+      "question": "Osmanlı Devleti'nde şer'i davalara bakan yüksek görevli sınıf mensubu kimdir?",
+      "options": [
+        "Kazasker",
+        "Defterdar",
+        "Nişancı",
+        "Kaptanıderya"
+      ],
+      "answer": 0,
+      "explanation": "Kazasker, adalet ve eğitim alanında görevli olup kadı ve müderrislerin atamalarında etkiliydi."
+    },
+    {
+      "id": "ags-tar-ek-056",
+      "category": "Osmanlı Kültür ve Medeniyeti",
+      "question": "Osmanlı Devleti'nde devletin mali işlerinden sorumlu divan üyesi kimdir?",
+      "options": [
+        "Reisülküttap",
+        "Defterdar",
+        "Nişancı",
+        "Yeniçeri ağası"
+      ],
+      "answer": 1,
+      "explanation": "Defterdar, devletin gelir ve giderlerinin yönetiminden sorumluydu."
+    },
+    {
+      "id": "ags-tar-ek-057",
+      "category": "Osmanlı Yenileşme Tarihi",
+      "question": "Osmanlı Devleti'nde ilk Türkçe resmî gazete hangisidir?",
+      "options": [
+        "Tercüman-ı Ahval",
+        "Takvim-i Vekayi",
+        "Ceride-i Havadis",
+        "İkdam"
+      ],
+      "answer": 1,
+      "explanation": "Takvim-i Vekayi, 1831'de yayımlanmaya başlayan ilk resmî Osmanlı gazetesidir."
+    },
+    {
+      "id": "ags-tar-ek-058",
+      "category": "Osmanlı Yenileşme Tarihi",
+      "question": "Tanzimat Fermanı hangi padişah döneminde ilan edilmiştir?",
+      "options": [
+        "II. Mahmut",
+        "Abdülmecid",
+        "Abdülaziz",
+        "II. Abdülhamit"
+      ],
+      "answer": 1,
+      "explanation": "Tanzimat Fermanı 1839'da Sultan Abdülmecid döneminde ilan edilmiştir."
+    },
+    {
+      "id": "ags-tar-ek-059",
+      "category": "Osmanlı Yenileşme Tarihi",
+      "question": "Kanun-i Esasi hangi yıl ilan edilmiştir?",
+      "options": [
+        "1808",
+        "1839",
+        "1856",
+        "1876"
+      ],
+      "answer": 3,
+      "explanation": "Osmanlı Devleti'nin ilk anayasası Kanun-i Esasi 1876'da ilan edilmiştir."
+    },
+    {
+      "id": "ags-tar-ek-060",
+      "category": "Millî Mücadele",
+      "question": "Mustafa Kemal Paşa, Samsun'a hangi tarihte çıkmıştır?",
+      "options": [
+        "19 Mayıs 1919",
+        "22 Haziran 1919",
+        "23 Nisan 1920",
+        "30 Ağustos 1922"
+      ],
+      "answer": 0,
+      "explanation": "Mustafa Kemal Paşa 19 Mayıs 1919'da Samsun'a çıkarak Millî Mücadele sürecini başlatmıştır."
+    },
+    {
+      "id": "ags-tar-ek-061",
+      "category": "Millî Mücadele",
+      "question": "Erzurum Kongresi hangi tarihler arasında toplanmıştır?",
+      "options": [
+        "4-11 Eylül 1919",
+        "23 Temmuz-7 Ağustos 1919",
+        "19-22 Mayıs 1919",
+        "20-29 Ekim 1919"
+      ],
+      "answer": 1,
+      "explanation": "Erzurum Kongresi 23 Temmuz-7 Ağustos 1919 tarihleri arasında toplanmıştır."
+    },
+    {
+      "id": "ags-tar-ek-062",
+      "category": "Millî Mücadele",
+      "question": "Sivas Kongresi'nde bütün millî cemiyetler hangi ad altında birleştirilmiştir?",
+      "options": [
+        "Anadolu ve Rumeli Müdafaa-i Hukuk Cemiyeti",
+        "Kuvayımilliye",
+        "Redd-i İlhak Cemiyeti",
+        "Müdafaa-i Milliye"
+      ],
+      "answer": 0,
+      "explanation": "Sivas Kongresi'nde millî cemiyetler Anadolu ve Rumeli Müdafaa-i Hukuk Cemiyeti adı altında birleştirilmiştir."
+    },
+    {
+      "id": "ags-tar-ek-063",
+      "category": "Millî Mücadele",
+      "question": "Türkiye Büyük Millet Meclisi hangi tarihte açılmıştır?",
+      "options": [
+        "23 Nisan 1920",
+        "19 Mayıs 1919",
+        "1 Kasım 1922",
+        "29 Ekim 1923"
+      ],
+      "answer": 0,
+      "explanation": "TBMM, 23 Nisan 1920'de Ankara'da açılmıştır."
+    },
+    {
+      "id": "ags-tar-ek-064",
+      "category": "Millî Mücadele",
+      "question": "Kütahya-Eskişehir Savaşları sonrasında Türk ordusunun çekildiği savunma hattı hangi nehir olmuştur?",
+      "options": [
+        "Kızılırmak",
+        "Sakarya",
+        "Gediz",
+        "Meriç"
+      ],
+      "answer": 1,
+      "explanation": "Türk ordusu Kütahya-Eskişehir yenilgisi sonrasında Sakarya Nehri'nin doğusuna çekilmiştir."
+    },
+    {
+      "id": "ags-tar-ek-065",
+      "category": "Atatürk İlke ve İnkılapları",
+      "question": "Saltanat hangi tarihte kaldırılmıştır?",
+      "options": [
+        "1 Kasım 1922",
+        "3 Mart 1924",
+        "29 Ekim 1923",
+        "24 Temmuz 1923"
+      ],
+      "answer": 0,
+      "explanation": "Saltanat 1 Kasım 1922'de kaldırılmıştır."
+    },
+    {
+      "id": "ags-tar-ek-066",
+      "category": "Atatürk İlke ve İnkılapları",
+      "question": "Halifelik hangi tarihte kaldırılmıştır?",
+      "options": [
+        "1 Kasım 1922",
+        "29 Ekim 1923",
+        "3 Mart 1924",
+        "17 Şubat 1926"
+      ],
+      "answer": 2,
+      "explanation": "Halifelik 3 Mart 1924'te kaldırılmıştır."
+    },
+    {
+      "id": "ags-tar-ek-067",
+      "category": "Atatürk İlke ve İnkılapları",
+      "question": "Tevhid-i Tedrisat Kanunu'nun temel amacı nedir?",
+      "options": [
+        "Eğitim ve öğretimde birliği sağlamak",
+        "Vergi sistemini düzenlemek",
+        "Medeni hukuku yenilemek",
+        "Ordunun komutasını birleştirmek"
+      ],
+      "answer": 0,
+      "explanation": "3 Mart 1924 tarihli kanunla eğitim kurumları Millî Eğitim Bakanlığı çatısı altında birleştirilmiştir."
+    },
+    {
+      "id": "ags-tar-ek-068",
+      "category": "Atatürk İlke ve İnkılapları",
+      "question": "Türk kadınına milletvekili seçme ve seçilme hakkı hangi yıl verilmiştir?",
+      "options": [
+        "1930",
+        "1933",
+        "1934",
+        "1937"
+      ],
+      "answer": 2,
+      "explanation": "Kadınlara milletvekili seçme ve seçilme hakkı 1934'te tanınmıştır."
+    },
+    {
+      "id": "ags-tar-ek-069",
+      "category": "Çağdaş Türk ve Dünya Tarihi",
+      "question": "Birleşmiş Milletler Teşkilatı hangi yıl kurulmuştur?",
+      "options": [
+        "1919",
+        "1945",
+        "1949",
+        "1955"
+      ],
+      "answer": 1,
+      "explanation": "Birleşmiş Milletler, II. Dünya Savaşı sonrasında 1945'te kurulmuştur."
     }
   ]
 }
