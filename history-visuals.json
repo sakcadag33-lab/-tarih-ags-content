@@ -1,0 +1,58 @@
+{
+  "rules": [
+    {
+      "pattern": "kut|töre|hükümdarlık",
+      "name": "KUT VE TÖRE",
+      "kind": "crown",
+      "tag": "Yönetme yetkisi · hukuk"
+    },
+    {
+      "pattern": "kurultay|toy",
+      "name": "KURULTAY",
+      "kind": "council",
+      "tag": "Danışma meclisi"
+    },
+    {
+      "pattern": "köktürk|kök türk|orhun|yazıt|mete|teoman",
+      "name": "İLK TÜRK DEVLETLERİ",
+      "kind": "stele",
+      "tag": "Kağanlık · yazıt · ordu"
+    },
+    {
+      "pattern": "uygur|maniheizm|ordu-balık",
+      "name": "UYGURLAR",
+      "kind": "city",
+      "tag": "Yerleşik hayat"
+    },
+    {
+      "pattern": "talas|karahanlı|gazneli|selçuklu|malazgirt|kutadgu|divân|divan",
+      "name": "TÜRK-İSLAM TARİHİ",
+      "kind": "book",
+      "tag": "Devlet · eser · savaş"
+    },
+    {
+      "pattern": "osmanlı|osman bey|orhan bey|edirne|söğüt|bursa|fetret|çaldıran|ridaniye|lale devri|müteferrika",
+      "name": "OSMANLI TARİHİ",
+      "kind": "crescent",
+      "tag": "Kuruluş · yükseliş · yenileşme"
+    },
+    {
+      "pattern": "amasya|erzurum|sivas|tbmm|lozan|saltanat|cumhuriyet|halifelik",
+      "name": "MİLLÎ MÜCADELE VE İNKILAPLAR",
+      "kind": "flag",
+      "tag": "Bağımsızlık · egemenlik"
+    },
+    {
+      "pattern": "nato|truman|marshall|varşova|birleşmiş milletler",
+      "name": "ÇAĞDAŞ DÜNYA",
+      "kind": "globe",
+      "tag": "Soğuk Savaş ve kurumlar"
+    },
+    {
+      "pattern": "sümer|hammurabi|nil|fenike|iyon|mezopotamya",
+      "name": "İLK UYGARLIKLAR",
+      "kind": "temple",
+      "tag": "Yazı · hukuk · coğrafya"
+    }
+  ]
+}
