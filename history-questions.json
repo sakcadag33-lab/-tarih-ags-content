@@ -1897,6 +1897,396 @@
       ],
       "answer": 1,
       "explanation": "Varşova Paktı, Sovyetler Birliği öncülüğünde Doğu Bloku ülkelerinin 1955'te oluşturduğu askerî ittifaktır."
+    },
+    {
+      "id": "ags-tar-ek-110",
+      "category": "İlk Türk Devletleri",
+      "question": "Türk adını devlet adı olarak kullanan ilk Türk devleti hangisidir?",
+      "options": [
+        "Asya Hun Devleti",
+        "I. Göktürk Devleti",
+        "Uygur Devleti",
+        "Avrupa Hun Devleti"
+      ],
+      "answer": 1,
+      "explanation": "I. Göktürk Devleti, Türk adını devlet adı olarak kullanan ilk Türk devletidir."
+    },
+    {
+      "id": "ags-tar-ek-111",
+      "category": "İlk Türk Devletleri",
+      "question": "I. Göktürk Devleti'nin kurucusu kimdir?",
+      "options": [
+        "Bumin Kağan",
+        "İstemi Yabgu",
+        "Bilge Kağan",
+        "Kutluk Kağan"
+      ],
+      "answer": 0,
+      "explanation": "Bumin Kağan, 552 yılında I. Göktürk Devleti'ni kurmuştur."
+    },
+    {
+      "id": "ags-tar-ek-112",
+      "category": "İlk Türk Devletleri",
+      "question": "Uygur Devleti'nin başkenti olarak bilinen Ordu-Balık hangi adla da anılır?",
+      "options": [
+        "Balasagun",
+        "Kaşgar",
+        "Karabalgasun",
+        "Semerkant"
+      ],
+      "answer": 2,
+      "explanation": "Ordu-Balık, Uygurların önemli başkenti olup Karabalgasun adıyla da bilinir."
+    },
+    {
+      "id": "ags-tar-ek-113",
+      "category": "İlk Türk Devletleri",
+      "question": "Eski Türklerde devlet işlerinin görüşüldüğü ve hükümdarın başkanlık ettiği meclise ne ad verilirdi?",
+      "options": [
+        "Kurultay",
+        "Divan-ı Hümayun",
+        "Şura-yı Devlet",
+        "Enderun"
+      ],
+      "answer": 0,
+      "explanation": "Kurultay (toy), eski Türklerde devlet işlerinin görüşüldüğü danışma meclisidir."
+    },
+    {
+      "id": "ags-tar-ek-114",
+      "category": "İlk Türk Devletleri",
+      "question": "Eski Türklerde hükümdarın eşine verilen unvan hangisidir?",
+      "options": [
+        "Yabgu",
+        "Hatun",
+        "Şad",
+        "Tigin"
+      ],
+      "answer": 1,
+      "explanation": "Hatun, hükümdarın eşi olup devlet yönetiminde ve diplomatik işlerde etkili olabilirdi."
+    },
+    {
+      "id": "ags-tar-ek-115",
+      "category": "Türk-İslam Tarihi",
+      "question": "Karahanlı hükümdarı Satuk Buğra Han hangi gelişmeyle tanınır?",
+      "options": [
+        "İslamiyet'i kabul eden ilk Karahanlı hükümdarı olması",
+        "Nizamiye Medreselerini kurması",
+        "Anadolu'yu fethetmesi",
+        "Abbasi halifeliğini kaldırması"
+      ],
+      "answer": 0,
+      "explanation": "Satuk Buğra Han, İslamiyet'i kabul eden ilk Karahanlı hükümdarı olarak kabul edilir."
+    },
+    {
+      "id": "ags-tar-ek-116",
+      "category": "Türk-İslam Tarihi",
+      "question": "Atabetü'l-Hakayık adlı eserin yazarı kimdir?",
+      "options": [
+        "Yusuf Has Hacib",
+        "Kaşgarlı Mahmud",
+        "Edip Ahmet Yüknekî",
+        "Ahmet Yesevî"
+      ],
+      "answer": 2,
+      "explanation": "Atabetü'l-Hakayık, Edip Ahmet Yüknekî tarafından kaleme alınmıştır."
+    },
+    {
+      "id": "ags-tar-ek-117",
+      "category": "Türk-İslam Tarihi",
+      "question": "Divan-ı Hikmet adlı eser hangi mutasavvıfa aittir?",
+      "options": [
+        "Mevlânâ",
+        "Hacı Bektaş Veli",
+        "Ahmet Yesevî",
+        "Yunus Emre"
+      ],
+      "answer": 2,
+      "explanation": "Divan-ı Hikmet, Türk tasavvuf edebiyatının önemli eserlerinden olup Ahmet Yesevî'ye aittir."
+    },
+    {
+      "id": "ags-tar-ek-118",
+      "category": "Türk-İslam Tarihi",
+      "question": "Büyük Selçuklu Devleti'nin kurucuları olarak kabul edilen kardeşler hangileridir?",
+      "options": [
+        "Tuğrul Bey ve Çağrı Bey",
+        "Alp Arslan ve Melikşah",
+        "Sencer ve Berkyaruk",
+        "Mahmut ve Mesut"
+      ],
+      "answer": 0,
+      "explanation": "Tuğrul Bey ve Çağrı Bey, Selçuklu siyasi teşkilatlanmasının ve Büyük Selçuklu Devleti'nin kuruluşunun öncü isimleridir."
+    },
+    {
+      "id": "ags-tar-ek-119",
+      "category": "Türkiye Selçuklu Tarihi",
+      "question": "1176 Miryokefalon Savaşı'nın Anadolu tarihi açısından en önemli sonucu hangisidir?",
+      "options": [
+        "Anadolu'nun Türk yurdu olduğu gerçeğinin Bizans tarafından kabul edilmesi yönünde önemli bir dönüm noktası olması",
+        "İstanbul'un fethedilmesi",
+        "Haçlı Seferleri'nin sona ermesi",
+        "Türkiye Selçuklu Devleti'nin yıkılması"
+      ],
+      "answer": 0,
+      "explanation": "Miryokefalon Zaferi, Bizans'ın Anadolu'yu Türklerden geri alma ümidini büyük ölçüde zayıflatmış ve Anadolu'nun Türk yurdu olma sürecini pekiştirmiştir."
+    },
+    {
+      "id": "ags-tar-ek-120",
+      "category": "Türkiye Selçuklu Tarihi",
+      "question": "Türkiye Selçuklu Devleti'nin ilk deniz aşırı fetih girişimleriyle ilişkilendirilen hükümdarı kimdir?",
+      "options": [
+        "I. Alaeddin Keykubad",
+        "I. Kılıç Arslan",
+        "I. Mesut",
+        "II. Kılıç Arslan"
+      ],
+      "answer": 0,
+      "explanation": "I. Alaeddin Keykubad döneminde Alanya (Alaiye) alınmış, Sinop ve Alanya limanlarıyla denizcilik faaliyetleri güçlendirilmiştir."
+    },
+    {
+      "id": "ags-tar-ek-121",
+      "category": "Osmanlı Kuruluş ve Yükselme",
+      "question": "Osmanlı Devleti'nin Rumeli'deki ilk önemli fetihlerinden biri olan Edirne hangi padişah döneminde alınmıştır?",
+      "options": [
+        "Osman Bey",
+        "Orhan Bey",
+        "I. Murad",
+        "Yıldırım Bayezid"
+      ],
+      "answer": 2,
+      "explanation": "Edirne, I. Murad döneminde fethedilmiş ve bir süre sonra Osmanlı Devleti'nin başkentlerinden biri olmuştur."
+    },
+    {
+      "id": "ags-tar-ek-122",
+      "category": "Osmanlı Kuruluş ve Yükselme",
+      "question": "Osmanlı tarihinde ilk kez savaş meydanında şehit olan padişah kimdir?",
+      "options": [
+        "Osman Bey",
+        "Orhan Bey",
+        "I. Murad",
+        "Yıldırım Bayezid"
+      ],
+      "answer": 2,
+      "explanation": "I. Murad, 1389 I. Kosova Savaşı sonrasında savaş alanında şehit edilen Osmanlı padişahıdır."
+    },
+    {
+      "id": "ags-tar-ek-123",
+      "category": "Osmanlı Kuruluş ve Yükselme",
+      "question": "Ankara Savaşı hangi iki hükümdar arasında yapılmıştır?",
+      "options": [
+        "Yıldırım Bayezid ile Timur",
+        "Fatih Sultan Mehmet ile Uzun Hasan",
+        "Yavuz Sultan Selim ile Şah İsmail",
+        "Kanuni Sultan Süleyman ile Şarlken"
+      ],
+      "answer": 0,
+      "explanation": "1402 Ankara Savaşı, Osmanlı hükümdarı Yıldırım Bayezid ile Timur arasında yapılmıştır."
+    },
+    {
+      "id": "ags-tar-ek-124",
+      "category": "Osmanlı Kuruluş ve Yükselme",
+      "question": "Osmanlı Devleti'nde İstanbul'u kuşatan ilk padişah kimdir?",
+      "options": [
+        "Orhan Bey",
+        "I. Murad",
+        "Yıldırım Bayezid",
+        "Fatih Sultan Mehmet"
+      ],
+      "answer": 2,
+      "explanation": "Yıldırım Bayezid, İstanbul'u birkaç kez kuşatmış; ancak fetih gerçekleşmemiştir."
+    },
+    {
+      "id": "ags-tar-ek-125",
+      "category": "Osmanlı Yükselme Dönemi",
+      "question": "Osmanlı Devleti'nin doğuda en geniş sınırlara ulaşmasında etkili olan ve 1639 Kasr-ı Şirin Antlaşması'yla sınırları büyük ölçüde belirlenen komşu devlet hangisidir?",
+      "options": [
+        "Avusturya",
+        "Safevî Devleti",
+        "Venedik",
+        "Lehistan"
+      ],
+      "answer": 1,
+      "explanation": "Kasr-ı Şirin Antlaşması, Osmanlı-Safevî sınırının önemli bölümünü belirlemiştir."
+    },
+    {
+      "id": "ags-tar-ek-126",
+      "category": "Osmanlı Yükselme Dönemi",
+      "question": "Preveze Deniz Zaferi hangi tarihte ve kimin komutasında kazanılmıştır?",
+      "options": [
+        "1453 - Fatih Sultan Mehmet",
+        "1517 - Piri Reis",
+        "1538 - Barbaros Hayreddin Paşa",
+        "1571 - Kılıç Ali Paşa"
+      ],
+      "answer": 2,
+      "explanation": "Barbaros Hayreddin Paşa komutasındaki Osmanlı donanması 1538 Preveze Deniz Savaşı'nı kazanmıştır."
+    },
+    {
+      "id": "ags-tar-ek-127",
+      "category": "Osmanlı Duraklama ve Gerileme",
+      "question": "Osmanlı Devleti ile Rusya arasında imzalanan Küçük Kaynarca Antlaşması hangi yıl yapılmıştır?",
+      "options": [
+        "1699",
+        "1718",
+        "1774",
+        "1792"
+      ],
+      "answer": 2,
+      "explanation": "1774 Küçük Kaynarca Antlaşması, 1768-1774 Osmanlı-Rus Savaşı'nı sona erdirmiştir."
+    },
+    {
+      "id": "ags-tar-ek-128",
+      "category": "Osmanlı Duraklama ve Gerileme",
+      "question": "Küçük Kaynarca Antlaşması'yla Osmanlı Devleti'nden bağımsız olduğu kabul edilen devlet hangisidir?",
+      "options": [
+        "Eflak",
+        "Kırım Hanlığı",
+        "Mora",
+        "Sırbistan"
+      ],
+      "answer": 1,
+      "explanation": "Küçük Kaynarca Antlaşması'yla Kırım Hanlığı siyasi bakımdan bağımsız hâle gelmiş, daha sonra Rusya tarafından ilhak edilmiştir."
+    },
+    {
+      "id": "ags-tar-ek-129",
+      "category": "Osmanlı Yenileşme Tarihi",
+      "question": "Osmanlı Devleti'nde ilk nüfus sayımı hangi padişah döneminde yapılmıştır?",
+      "options": [
+        "III. Selim",
+        "II. Mahmut",
+        "Abdülmecid",
+        "Abdülaziz"
+      ],
+      "answer": 1,
+      "explanation": "Osmanlı Devleti'nde modern anlamdaki ilk nüfus sayımı 1831'de II. Mahmut döneminde yapılmıştır."
+    },
+    {
+      "id": "ags-tar-ek-130",
+      "category": "Osmanlı Yenileşme Tarihi",
+      "question": "Tanzimat Fermanı'nın temel güvencelerinden biri aşağıdakilerden hangisidir?",
+      "options": [
+        "Can, mal ve namus güvenliğinin sağlanması",
+        "Saltanatın kaldırılması",
+        "Cumhuriyetin ilanı",
+        "Yeniçeri Ocağı'nın kurulması"
+      ],
+      "answer": 0,
+      "explanation": "1839 Tanzimat Fermanı can, mal ve namus güvenliği ile vergi ve askerlik işlerinde düzenlemeler öngörmüştür."
+    },
+    {
+      "id": "ags-tar-ek-131",
+      "category": "Osmanlı Dağılma Dönemi",
+      "question": "Osmanlı Devleti'nde II. Meşrutiyet hangi yıl ilan edilmiştir?",
+      "options": [
+        "1876",
+        "1908",
+        "1912",
+        "1918"
+      ],
+      "answer": 1,
+      "explanation": "II. Meşrutiyet, 1908 yılında ilan edilmiştir."
+    },
+    {
+      "id": "ags-tar-ek-132",
+      "category": "Osmanlı Dağılma Dönemi",
+      "question": "31 Mart Vakası hangi yıl meydana gelmiştir?",
+      "options": [
+        "1876",
+        "1908",
+        "1909",
+        "1913"
+      ],
+      "answer": 2,
+      "explanation": "31 Mart Vakası, Rumi takvime göre 31 Mart 1325'te, miladi 1909 yılında meydana gelmiştir."
+    },
+    {
+      "id": "ags-tar-ek-133",
+      "category": "Millî Mücadele Hazırlık Dönemi",
+      "question": "Aşağıdakilerden hangisi Havza Genelgesi'nin amaçlarından biridir?",
+      "options": [
+        "İşgallere karşı mitingler düzenlenmesini ve protesto telgrafları çekilmesini sağlamak",
+        "TBMM'yi açmak",
+        "Saltanatı kaldırmak",
+        "Lozan görüşmelerini başlatmak"
+      ],
+      "answer": 0,
+      "explanation": "Havza Genelgesi, işgallere karşı halkın bilinçlendirilmesini ve yurt genelinde protestolar düzenlenmesini amaçlamıştır."
+    },
+    {
+      "id": "ags-tar-ek-134",
+      "category": "Millî Mücadele Hazırlık Dönemi",
+      "question": "Amasya Görüşmeleri hangi taraflar arasında yapılmıştır?",
+      "options": [
+        "TBMM ile İtilaf Devletleri",
+        "Temsil Heyeti ile İstanbul Hükûmeti temsilcileri",
+        "Osmanlı ile Rusya",
+        "Ankara Hükûmeti ile Yunanistan"
+      ],
+      "answer": 1,
+      "explanation": "Amasya Görüşmeleri, Temsil Heyeti adına Mustafa Kemal Paşa ile İstanbul Hükûmeti temsilcisi Salih Paşa arasında 1919'da yapılmıştır."
+    },
+    {
+      "id": "ags-tar-ek-135",
+      "category": "Millî Mücadele",
+      "question": "Güney Cephesi'nde Fransızlara karşı direnişiyle öne çıkan şehirlerden biri hangisidir?",
+      "options": [
+        "Antep",
+        "Edirne",
+        "İzmir",
+        "Kars"
+      ],
+      "answer": 0,
+      "explanation": "Antep, Maraş ve Urfa'da Fransız işgaline ve destekledikleri birliklere karşı önemli yerel direnişler yaşanmıştır."
+    },
+    {
+      "id": "ags-tar-ek-136",
+      "category": "Millî Mücadele",
+      "question": "Mudanya Ateşkes Antlaşması hangi tarihte imzalanmıştır?",
+      "options": [
+        "30 Ekim 1918",
+        "11 Ekim 1922",
+        "24 Temmuz 1923",
+        "19 Mayıs 1919"
+      ],
+      "answer": 1,
+      "explanation": "Mudanya Ateşkes Antlaşması 11 Ekim 1922'de imzalanmış ve silahlı çatışma dönemi sona ermiştir."
+    },
+    {
+      "id": "ags-tar-ek-137",
+      "category": "Atatürk İlke ve İnkılapları",
+      "question": "Türk Medeni Kanunu hangi tarihte kabul edilmiştir?",
+      "options": [
+        "3 Mart 1924",
+        "17 Şubat 1926",
+        "1 Kasım 1928",
+        "5 Aralık 1934"
+      ],
+      "answer": 1,
+      "explanation": "Türk Medeni Kanunu 17 Şubat 1926'da kabul edilmiştir."
+    },
+    {
+      "id": "ags-tar-ek-138",
+      "category": "Atatürk İlke ve İnkılapları",
+      "question": "Türkiye'de Latin esaslı Türk alfabesi hangi yıl kabul edilmiştir?",
+      "options": [
+        "1923",
+        "1926",
+        "1928",
+        "1933"
+      ],
+      "answer": 2,
+      "explanation": "Yeni Türk harfleri 1 Kasım 1928'de kabul edilmiştir."
+    },
+    {
+      "id": "ags-tar-ek-139",
+      "category": "Çağdaş Türk ve Dünya Tarihi",
+      "question": "Türkiye, Birleşmiş Milletler Teşkilatına hangi yıl üye olmuştur?",
+      "options": [
+        "1945",
+        "1949",
+        "1952",
+        "1955"
+      ],
+      "answer": 0,
+      "explanation": "Türkiye, Birleşmiş Milletler'in kurucu üyeleri arasında yer almış ve 1945'te örgüte katılmıştır."
     }
   ]
 }
