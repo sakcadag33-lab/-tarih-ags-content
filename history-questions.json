@@ -2287,6 +2287,266 @@
       ],
       "answer": 0,
       "explanation": "Türkiye, Birleşmiş Milletler'in kurucu üyeleri arasında yer almış ve 1945'te örgüte katılmıştır."
+    },
+    {
+      "id": "ags-tar-ek-140",
+      "category": "İslamiyet Öncesi Türk Tarihi",
+      "question": "Asya Hun Devleti'nin bilinen ilk hükümdarı kimdir?",
+      "options": [
+        "Mete Han",
+        "Teoman",
+        "Bumin Kağan",
+        "Attila"
+      ],
+      "answer": 1,
+      "explanation": "Teoman, Çin kaynaklarında adı geçen ve Asya Hun Devleti'nin bilinen ilk hükümdarı kabul edilen kişidir."
+    },
+    {
+      "id": "ags-tar-ek-141",
+      "category": "İslamiyet Öncesi Türk Tarihi",
+      "question": "Onlu askerî teşkilatı sistemli biçimde uyguladığı kabul edilen hükümdar kimdir?",
+      "options": [
+        "Mete Han",
+        "İstemi Yabgu",
+        "Bilge Kağan",
+        "Alp Er Tunga"
+      ],
+      "answer": 0,
+      "explanation": "Mete Han'ın orduyu onlu sisteme göre teşkilatlandırdığı kabul edilir."
+    },
+    {
+      "id": "ags-tar-ek-142",
+      "category": "İslamiyet Öncesi Türk Tarihi",
+      "question": "Uygurların yerleşik yaşama geçmesinde ve şehir kültürünün gelişmesinde etkili olan din hangisidir?",
+      "options": [
+        "Musevilik",
+        "Maniheizm",
+        "Hristiyanlık",
+        "Budizm"
+      ],
+      "answer": 1,
+      "explanation": "Maniheizm'in savaşçılığı sınırlayan öğretileri, Uygurlarda yerleşik yaşam ve şehir kültürünün gelişmesinde etkili olmuştur."
+    },
+    {
+      "id": "ags-tar-ek-143",
+      "category": "İslamiyet Öncesi Türk Tarihi",
+      "question": "Kavimler Göçü'nün Avrupa'daki sonuçlarından biri aşağıdakilerden hangisidir?",
+      "options": [
+        "Feodalitenin güçlenmesi",
+        "Coğrafi Keşiflerin başlaması",
+        "Reform hareketlerinin sona ermesi",
+        "Sanayi Devrimi'nin gerçekleşmesi"
+      ],
+      "answer": 0,
+      "explanation": "Kavimler Göçü, Avrupa'da siyasi ve toplumsal dengeleri değiştirmiş; feodalitenin oluşumunu hızlandıran etkenlerden biri olmuştur."
+    },
+    {
+      "id": "ags-tar-ek-144",
+      "category": "Türk-İslam Tarihi",
+      "question": "Gazneli Mahmut'a Abbasi halifesi tarafından verilen unvan hangisidir?",
+      "options": [
+        "Sultan",
+        "Padişah",
+        "Kağan",
+        "Hakanü'l-bahreyn"
+      ],
+      "answer": 0,
+      "explanation": "Gazneli Mahmut, Abbasi halifesi tarafından sultan unvanıyla anılan ilk Türk hükümdarı olarak kabul edilir."
+    },
+    {
+      "id": "ags-tar-ek-145",
+      "category": "Türk-İslam Tarihi",
+      "question": "Nizamiye Medreseleri hangi devlet döneminde, kimin vezirliği sırasında yaygın biçimde kurulmuştur?",
+      "options": [
+        "Karahanlılar - Yusuf Has Hacib",
+        "Büyük Selçuklular - Nizamülmülk",
+        "Gazneliler - Biruni",
+        "Harzemşahlar - Alaeddin Tekiş"
+      ],
+      "answer": 1,
+      "explanation": "Büyük Selçuklu veziri Nizamülmülk, özellikle Bağdat olmak üzere çeşitli merkezlerde Nizamiye Medreselerinin kurulmasını sağlamıştır."
+    },
+    {
+      "id": "ags-tar-ek-146",
+      "category": "Türk-İslam Tarihi",
+      "question": "İlk Türk-İslam edebî eserlerinden Kutadgu Bilig'in yazarı kimdir?",
+      "options": [
+        "Kaşgarlı Mahmud",
+        "Edip Ahmet Yüknekî",
+        "Yusuf Has Hacib",
+        "Ahmet Yesevî"
+      ],
+      "answer": 2,
+      "explanation": "Kutadgu Bilig, Karahanlı döneminde Yusuf Has Hacib tarafından yazılmıştır."
+    },
+    {
+      "id": "ags-tar-ek-147",
+      "category": "Türkiye Selçuklu Tarihi",
+      "question": "Türkiye Selçuklu Devleti'nin kurucusu kimdir?",
+      "options": [
+        "I. Kılıç Arslan",
+        "Kutalmışoğlu Süleyman Şah",
+        "I. Mesut",
+        "Danişment Gazi"
+      ],
+      "answer": 1,
+      "explanation": "Kutalmışoğlu Süleyman Şah, Türkiye Selçuklu Devleti'nin kurucusu kabul edilir."
+    },
+    {
+      "id": "ags-tar-ek-148",
+      "category": "Türkiye Selçuklu Tarihi",
+      "question": "Türkiye Selçuklu Devleti'nin başkentini İznik'ten Konya'ya taşıyan hükümdar kimdir?",
+      "options": [
+        "I. Kılıç Arslan",
+        "I. Mesut",
+        "II. Kılıç Arslan",
+        "I. Gıyaseddin Keyhüsrev"
+      ],
+      "answer": 1,
+      "explanation": "I. Mesut döneminde başkent Konya'ya taşınmıştır."
+    },
+    {
+      "id": "ags-tar-ek-149",
+      "category": "Türkiye Selçuklu Tarihi",
+      "question": "Türkiye Selçuklularının Karadeniz ticaretini geliştirmek amacıyla önemli bir liman kenti olarak ele geçirdiği şehir hangisidir?",
+      "options": [
+        "Sinop",
+        "İzmir",
+        "Antalya",
+        "Foça"
+      ],
+      "answer": 0,
+      "explanation": "Sinop, I. İzzeddin Keykavus döneminde 1214'te fethedilerek Karadeniz ticaretinde önemli bir liman hâline getirilmiştir."
+    },
+    {
+      "id": "ags-tar-ek-150",
+      "category": "Osmanlı Kuruluş Dönemi",
+      "question": "Osmanlı Beyliği'nin Bizans'a karşı kazandığı ilk önemli meydan savaşı olarak kabul edilen savaş hangisidir?",
+      "options": [
+        "Sırpsındığı",
+        "Koyunhisar (Bafeus)",
+        "I. Kosova",
+        "Çirmen"
+      ],
+      "answer": 1,
+      "explanation": "1302 Koyunhisar (Bafeus) Savaşı, Osmanlıların Bizans'a karşı kazandığı ilk önemli meydan savaşı kabul edilir."
+    },
+    {
+      "id": "ags-tar-ek-151",
+      "category": "Osmanlı Kuruluş Dönemi",
+      "question": "Osmanlı Devleti'nde ilk düzenli yaya ve müsellem ordusu hangi padişah döneminde kurulmuştur?",
+      "options": [
+        "Osman Bey",
+        "Orhan Bey",
+        "I. Murad",
+        "Yıldırım Bayezid"
+      ],
+      "answer": 1,
+      "explanation": "Orhan Bey döneminde yaya ve müsellem adı verilen ilk düzenli askerî birlikler oluşturulmuştur."
+    },
+    {
+      "id": "ags-tar-ek-152",
+      "category": "Osmanlı Yükselme Dönemi",
+      "question": "Osmanlı Devleti'nin halifelik makamı üzerinde siyasi nüfuz kurmasını sağlayan Mısır Seferi hangi padişah döneminde yapılmıştır?",
+      "options": [
+        "Fatih Sultan Mehmet",
+        "Yavuz Sultan Selim",
+        "Kanuni Sultan Süleyman",
+        "II. Bayezid"
+      ],
+      "answer": 1,
+      "explanation": "Yavuz Sultan Selim'in 1516-1517 Mısır Seferi sonucunda Memlük Devleti yıkılmış, kutsal emanetler İstanbul'a getirilmiştir."
+    },
+    {
+      "id": "ags-tar-ek-153",
+      "category": "Osmanlı Yükselme Dönemi",
+      "question": "Kanuni Sultan Süleyman döneminde Fransa'ya verilen kapitülasyonların temel amaçlarından biri hangisidir?",
+      "options": [
+        "Avrupa'da siyasi ve ekonomik iş birliği kurarak Habsburg gücünü dengelemek",
+        "Yeniçeri Ocağı'nı kaldırmak",
+        "İran'la sınır sorunlarını çözmek",
+        "Akdeniz ticaretini tamamen durdurmak"
+      ],
+      "answer": 0,
+      "explanation": "Fransa'ya verilen kapitülasyonlar, Habsburgların Avrupa'daki gücünü dengelemeye yönelik siyasi ve ekonomik araçlardan biri olmuştur."
+    },
+    {
+      "id": "ags-tar-ek-154",
+      "category": "Osmanlı Kültür ve Medeniyeti",
+      "question": "Osmanlı Devleti'nde mali işlerden sorumlu Divan-ı Hümayun üyesi kimdir?",
+      "options": [
+        "Kazasker",
+        "Defterdar",
+        "Nişancı",
+        "Reisülküttap"
+      ],
+      "answer": 1,
+      "explanation": "Defterdar, devletin maliye işlerini yürütür ve gelir-gider kayıtlarından sorumluydu."
+    },
+    {
+      "id": "ags-tar-ek-155",
+      "category": "Osmanlı Kültür ve Medeniyeti",
+      "question": "Osmanlı Devleti'nde fethedilen bölgelerde halkın yerinde bırakılarak vergi ve askerlik yükümlülüklerinin düzenlenmesiyle ilişkili politika hangisidir?",
+      "options": [
+        "İskân politikası",
+        "İstimâlet politikası",
+        "Devşirme sistemi",
+        "Müsadere"
+      ],
+      "answer": 1,
+      "explanation": "İstimâlet politikası, fethedilen bölgelerde halka hoşgörülü ve adaletli davranarak Osmanlı yönetimine bağlılığı artırmayı amaçlamıştır."
+    },
+    {
+      "id": "ags-tar-ek-156",
+      "category": "Osmanlı Yenileşme Tarihi",
+      "question": "Lale Devri hangi antlaşmadan sonra başlamıştır?",
+      "options": [
+        "Karlofça Antlaşması",
+        "Pasarofça Antlaşması",
+        "Küçük Kaynarca Antlaşması",
+        "Yaş Antlaşması"
+      ],
+      "answer": 1,
+      "explanation": "1718 Pasarofça Antlaşması sonrasında başlayan dönem, 1730 Patrona Halil İsyanı'yla sona ermiştir."
+    },
+    {
+      "id": "ags-tar-ek-157",
+      "category": "Osmanlı Yenileşme Tarihi",
+      "question": "Osmanlı Devleti'nde ilk Türk matbaası hangi dönemde ve kim tarafından kurulmuştur?",
+      "options": [
+        "Lale Devri - İbrahim Müteferrika ve Sait Efendi",
+        "Tanzimat - Şinasi",
+        "II. Mahmut - Mustafa Reşit Paşa",
+        "III. Selim - Koca Sekbanbaşı"
+      ],
+      "answer": 0,
+      "explanation": "İbrahim Müteferrika ve Sait Efendi'nin girişimiyle ilk Türk matbaası 1727'de kurulmuştur."
+    },
+    {
+      "id": "ags-tar-ek-158",
+      "category": "Millî Mücadele Hazırlık Dönemi",
+      "question": "Misakımillî kararları Osmanlı Mebusan Meclisi'nde hangi tarihte kabul edilmiştir?",
+      "options": [
+        "23 Nisan 1920",
+        "28 Ocak 1920",
+        "19 Mayıs 1919",
+        "11 Ekim 1922"
+      ],
+      "answer": 1,
+      "explanation": "Misakımillî kararları 28 Ocak 1920'de kabul edilmiş, 17 Şubat 1920'de kamuoyuna açıklanmıştır."
+    },
+    {
+      "id": "ags-tar-ek-159",
+      "category": "Atatürk İlke ve İnkılapları",
+      "question": "Tevhid-i Tedrisat Kanunu hangi tarihte kabul edilmiştir?",
+      "options": [
+        "3 Mart 1924",
+        "17 Şubat 1926",
+        "1 Kasım 1928",
+        "29 Ekim 1923"
+      ],
+      "answer": 0,
+      "explanation": "Tevhid-i Tedrisat Kanunu 3 Mart 1924'te kabul edilerek eğitim ve öğretim kurumları Millî Eğitim Bakanlığına bağlanmıştır."
     }
   ]
 }
