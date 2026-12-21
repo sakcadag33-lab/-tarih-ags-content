@@ -2577,15 +2577,15 @@
     {
       "id": "ags-tar-ek-162",
       "category": "Türk-İslam Tarihi",
-      "question": "Karahanlı hükümdarı Satuk Buğra Han'ın İslamiyet'i kabul etmesi, Türk tarihi açısından hangi gelişmeyle ilişkilendirilir?",
+      "question": "İslamiyet'i kabul eden ilk Türk hükümdarı olarak kabul edilen Karahanlı hükümdarı kimdir?",
       "options": [
-        "Türklerin İslamiyet'i kabul sürecinin başlaması",
-        "Anadolu'da ilk Türk siyasi birliğinin kurulması",
-        "Büyük Selçuklu Devleti'nin yıkılması",
-        "Abbasi halifeliğinin sona ermesi"
+        "Satuk Buğra Han",
+        "Bilge Kağan",
+        "Alp Arslan",
+        "Tuğrul Bey"
       ],
       "answer": 0,
-      "explanation": "Satuk Buğra Han'ın İslamiyet'i kabulü, Karahanlılar çevresinde Türklerin İslamlaşma sürecinin önemli dönüm noktalarındandır."
+      "explanation": "Satuk Buğra Han'ın İslamiyet'i kabul etmesi, Karahanlıların İslamlaşma sürecinde dönüm noktası olmuş ve onu İslamiyet'i kabul eden ilk Türk hükümdarlarından biri olarak öne çıkarmıştır."
     },
     {
       "id": "ags-tar-ek-163",
@@ -2647,7 +2647,7 @@
         "Mukataa",
         "Tımar",
         "İltizam",
-        " malikâne"
+        "Malikâne"
       ],
       "answer": 1,
       "explanation": "Tımar, belirli vergi gelirlerinin hizmet karşılığında sipahilere bırakıldığı dirlik sisteminin yaygın türüdür; taşra askerî teşkilatını desteklemiştir."
@@ -2733,7 +2733,7 @@
     {
       "id": "ags-tar-ek-174",
       "category": "Atatürk İlke ve İnkılapları",
-      "question": "Türkiye'de uluslararası takvim ve saat sisteminin kabul edilmesini sağlayan düzenleme hangi yıl yürürlüğe girmiştir?",
+      "question": "Türkiye'de Miladi takvim ve uluslararası saat sistemine geçişi düzenleyen kanunlar hangi yıl kabul edilmiştir?",
       "options": [
         "1924",
         "1925",
@@ -2759,7 +2759,7 @@
     {
       "id": "ags-tar-ek-176",
       "category": "Çağdaş Türk ve Dünya Tarihi",
-      "question": "I. Dünya Savaşı'nı resmen sona erdiren ve Almanya ile İtilaf Devletleri arasında imzalanan antlaşma hangisidir?",
+      "question": "Almanya ile İtilaf Devletleri arasında I. Dünya Savaşı sonrasında imzalanan ve Almanya'ya ağır koşullar getiren antlaşma hangisidir?",
       "options": [
         "Saint-Germain Antlaşması",
         "Versay Antlaşması",
