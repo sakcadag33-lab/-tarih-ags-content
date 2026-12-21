@@ -1637,6 +1637,266 @@
       ],
       "answer": 2,
       "explanation": "Kuzey Atlantik Antlaşması Örgütü (NATO), 4 Nisan 1949'da kurulmuştur. Türkiye 1952'de üye olmuştur."
+    },
+    {
+      "id": "ags-tar-ek-090",
+      "category": "İlk Türk Devletleri",
+      "question": "II. Göktürk Devleti'nin yeniden kurulmasında öncü rol oynayan hükümdar kimdir?",
+      "options": [
+        "Bumin Kağan",
+        "İlteriş (Kutluk) Kağan",
+        "Kapgan Kağan",
+        "Bilge Kağan"
+      ],
+      "answer": 1,
+      "explanation": "İlteriş (Kutluk) Kağan, 682'de II. Göktürk Devleti'ni yeniden kurmuştur."
+    },
+    {
+      "id": "ags-tar-ek-091",
+      "category": "İlk Türk Devletleri",
+      "question": "Orhun Yazıtları'nda Türk milletine öğütler veren ve devletin yönetim anlayışını anlatan Bilge Tonyukuk hangi göreviyle tanınır?",
+      "options": [
+        "Vezir ve danışman",
+        "Uygur hükümdarı",
+        "İslam halifesi",
+        "Bizans elçisi"
+      ],
+      "answer": 0,
+      "explanation": "Tonyukuk, II. Göktürk Devleti'nde önemli bir devlet adamı, vezir ve danışmandır."
+    },
+    {
+      "id": "ags-tar-ek-092",
+      "category": "İlk Türk Devletleri",
+      "question": "Avrupa Hun Devleti'nin en parlak dönemi hangi hükümdarın zamanında yaşanmıştır?",
+      "options": [
+        "Balamir",
+        "Rua",
+        "Attila",
+        "Mete Han"
+      ],
+      "answer": 2,
+      "explanation": "Attila döneminde Avrupa Hun Devleti, Doğu ve Batı Roma üzerinde büyük siyasi ve askerî baskı kurmuştur."
+    },
+    {
+      "id": "ags-tar-ek-093",
+      "category": "Türk-İslam Tarihi",
+      "question": "Dandanakan Savaşı'nda Büyük Selçuklu Devleti'nin karşısında hangi devlet bulunuyordu?",
+      "options": [
+        "Karahanlılar",
+        "Gazneliler",
+        "Harzemşahlar",
+        "Bizans"
+      ],
+      "answer": 1,
+      "explanation": "1040 Dandanakan Savaşı, Selçuklular ile Gazneliler arasında yapılmış; Selçukluların bağımsız devlet hâline gelişini hızlandırmıştır."
+    },
+    {
+      "id": "ags-tar-ek-094",
+      "category": "Türk-İslam Tarihi",
+      "question": "Büyük Selçuklu Devleti'nde ikta sisteminin temel amaçlarından biri aşağıdakilerden hangisidir?",
+      "options": [
+        "Toprağın özel mülkiyetini yaygınlaştırmak",
+        "Devletin asker ve vergi düzenini taşrada sürdürmek",
+        "Deniz ticaretini devlet tekeline almak",
+        "Veraset sistemini kaldırmak"
+      ],
+      "answer": 1,
+      "explanation": "İkta sistemiyle devlet, bazı vergi gelirlerini hizmet karşılığı görevlilere tahsis ederek taşrada asker yetiştirilmesini ve vergi düzenini desteklemiştir."
+    },
+    {
+      "id": "ags-tar-ek-095",
+      "category": "Türkiye Selçuklu Tarihi",
+      "question": "Türkiye Selçuklularının 1243 Kösedağ Savaşı'nda yenilmesinin en önemli siyasi sonucu hangisidir?",
+      "options": [
+        "Bizans'ın Anadolu'dan tamamen çıkarılması",
+        "Moğol egemenliğinin güçlenmesi ve siyasi otoritenin zayıflaması",
+        "İstanbul'un fethedilmesi",
+        "Haçlı Seferleri'nin başlaması"
+      ],
+      "answer": 1,
+      "explanation": "Kösedağ yenilgisi sonrasında Türkiye Selçukluları Moğol nüfuzu altına girmiş, Anadolu'da merkezî otorite zayıflamıştır."
+    },
+    {
+      "id": "ags-tar-ek-096",
+      "category": "Türkiye Selçuklu Tarihi",
+      "question": "Türkiye Selçuklularında kervansarayların yaygınlaştırılması öncelikle hangi ekonomik faaliyeti geliştirmeye yöneliktir?",
+      "options": [
+        "Tarımda makineleşme",
+        "Ticaret ve ulaşım güvenliği",
+        "Madenlerin devletleştirilmesi",
+        "Deniz aşırı sömürgecilik"
+      ],
+      "answer": 1,
+      "explanation": "Kervansaraylar tüccarların konaklama ve güvenlik ihtiyaçlarını karşılayarak ticaret yollarının işlerliğini artırmıştır."
+    },
+    {
+      "id": "ags-tar-ek-097",
+      "category": "Osmanlı Kuruluş ve Yükselme",
+      "question": "Osmanlı Devleti'nin Rumeli'de kalıcı hâle gelmesinde aşağıdaki gelişmelerden hangisi doğrudan etkili olmuştur?",
+      "options": [
+        "Çimpe Kalesi'nin üs olarak kullanılması",
+        "Ankara Savaşı'nın kazanılması",
+        "Karlofça Antlaşması'nın imzalanması",
+        "Mısır Seferi'nin yapılması"
+      ],
+      "answer": 0,
+      "explanation": "Orhan Bey döneminde alınan Çimpe Kalesi, Osmanlıların Rumeli fetihlerinde kullandığı ilk önemli üslerden biri olmuştur."
+    },
+    {
+      "id": "ags-tar-ek-098",
+      "category": "Osmanlı Kuruluş ve Yükselme",
+      "question": "İstanbul'un fethinin ardından boğazların kontrolünü güçlendirmek amacıyla Fatih Sultan Mehmet tarafından yaptırılan hisar hangisidir?",
+      "options": [
+        "Anadolu Hisarı",
+        "Rumeli Hisarı",
+        "Yedikule",
+        "Kilitbahir"
+      ],
+      "answer": 3,
+      "explanation": "Çanakkale Boğazı'nın kontrolünü güçlendirmek için Kilitbahir Kalesi yaptırılmıştır; Rumeli Hisarı ise İstanbul'un fethi öncesinde Boğaz'ın kuzeyine inşa edilmiştir."
+    },
+    {
+      "id": "ags-tar-ek-099",
+      "category": "Osmanlı Kültür ve Medeniyeti",
+      "question": "Osmanlı klasik döneminde Divan-ı Hümayun kararlarının yazışma ve dış ilişkiler boyutunda görev yapan kalem teşkilatının başındaki görevli kimdir?",
+      "options": [
+        "Reisülküttap",
+        "Kazasker",
+        "Defterdar",
+        "Yeniçeri ağası"
+      ],
+      "answer": 0,
+      "explanation": "Reisülküttap, Divan-ı Hümayun'un yazışma işlerinde görev yapmış; zamanla dışişleri alanında da önem kazanmıştır."
+    },
+    {
+      "id": "ags-tar-ek-100",
+      "category": "Osmanlı Kültür ve Medeniyeti",
+      "question": "Osmanlı Devleti'nde tımar sisteminin uygulanmasıyla aşağıdakilerden hangisinin sağlanması amaçlanmıştır?",
+      "options": [
+        "Merkez ordusunun tamamen kaldırılması",
+        "Taşrada üretimin ve eyalet askerî gücünün desteklenmesi",
+        "Ticaretin yalnızca yabancılara bırakılması",
+        "Deniz kuvvetlerinin eyaletlere devredilmesi"
+      ],
+      "answer": 1,
+      "explanation": "Tımar sistemi tarımsal üretimin devamını, vergi gelirlerinin toplanmasını ve sipahi adı verilen eyalet askerlerinin yetişmesini desteklemiştir."
+    },
+    {
+      "id": "ags-tar-ek-101",
+      "category": "Osmanlı Duraklama ve Gerileme",
+      "question": "Osmanlı Devleti'nin 1699 Karlofça Antlaşması'yla ilk kez büyük ölçüde toprak kaybetmesi hangi genel tarihsel sürecin göstergesidir?",
+      "options": [
+        "Batıda savunmadan taarruza geçiş",
+        "Batıda uzun süreli toprak kayıpları döneminin belirginleşmesi",
+        "Anadolu Türk siyasi birliğinin kurulması",
+        "Kapitülasyonların tamamen kaldırılması"
+      ],
+      "answer": 1,
+      "explanation": "Karlofça, Osmanlı'nın Avrupa karşısında geniş çaplı toprak kayıplarını kabul ettiği önemli bir dönüm noktasıdır."
+    },
+    {
+      "id": "ags-tar-ek-102",
+      "category": "Osmanlı Yenileşme Tarihi",
+      "question": "III. Selim döneminde kurulan Nizam-ı Cedid ordusunun temel amacı aşağıdakilerden hangisidir?",
+      "options": [
+        "Yeniçeri Ocağı'nı genişletmek",
+        "Avrupa tarzında eğitimli ve düzenli bir askerî güç oluşturmak",
+        "Tımar sistemini yeniden canlandırmak",
+        "Donanmayı tamamen kaldırmak"
+      ],
+      "answer": 1,
+      "explanation": "Nizam-ı Cedid, Avrupa örnek alınarak oluşturulan yeni ve düzenli bir askerî teşkilattır."
+    },
+    {
+      "id": "ags-tar-ek-103",
+      "category": "Osmanlı Yenileşme Tarihi",
+      "question": "II. Mahmut döneminde Yeniçeri Ocağı'nın kaldırılması olayı hangi adla anılır?",
+      "options": [
+        "Vak'a-i Hayriye",
+        "31 Mart Vakası",
+        "Patrona Halil İsyanı",
+        "Babıali Baskını"
+      ],
+      "answer": 0,
+      "explanation": "Yeniçeri Ocağı 1826'da Vak'a-i Hayriye adı verilen olayla kaldırılmıştır."
+    },
+    {
+      "id": "ags-tar-ek-104",
+      "category": "Osmanlı Dağılma Dönemi",
+      "question": "1876'da Kanun-i Esasi'nin ilan edilmesiyle Osmanlı Devleti'nde hangi yönetim uygulaması başlamıştır?",
+      "options": [
+        "Mutlak monarşinin güçlendirilmesi",
+        "Meşrutiyet yönetimi",
+        "Cumhuriyet yönetimi",
+        "Saltanatın kaldırılması"
+      ],
+      "answer": 1,
+      "explanation": "Kanun-i Esasi'nin ilanıyla I. Meşrutiyet dönemi başlamış ve anayasal yönetime geçilmiştir."
+    },
+    {
+      "id": "ags-tar-ek-105",
+      "category": "Millî Mücadele Hazırlık Dönemi",
+      "question": "Mondros Ateşkes Antlaşması'nın hangi maddesi İtilaf Devletlerine güvenliklerini tehdit eden bir durum ortaya çıktığında istedikleri stratejik yeri işgal etme imkânı vermiştir?",
+      "options": [
+        "Boğazların açılması maddesi",
+        "7. madde",
+        "Ordunun terhis edilmesi maddesi",
+        "Haberleşmenin denetlenmesi maddesi"
+      ],
+      "answer": 1,
+      "explanation": "Mondros Ateşkesi'nin 7. maddesi, İtilaf Devletlerine güvenliklerini tehdit eden bir durum gerekçesiyle stratejik noktaları işgal etme olanağı tanımıştır."
+    },
+    {
+      "id": "ags-tar-ek-106",
+      "category": "Millî Mücadele",
+      "question": "Aşağıdakilerden hangisi I. İnönü Savaşı'nın sonuçlarından biri olarak kabul edilir?",
+      "options": [
+        "Mudanya Ateşkesi'nin imzalanması",
+        "Londra Konferansı'na TBMM'nin davet edilmesi",
+        "İstanbul'un işgalden kurtulması",
+        "Lozan Antlaşması'nın imzalanması"
+      ],
+      "answer": 1,
+      "explanation": "I. İnönü Zaferi'nin ardından TBMM, Londra Konferansı'na davet edilerek uluslararası alanda muhatap kabul edilmiştir."
+    },
+    {
+      "id": "ags-tar-ek-107",
+      "category": "Millî Mücadele",
+      "question": "Sakarya Meydan Muharebesi'nin ardından Mustafa Kemal'e verilen unvan ve rütbe hangisidir?",
+      "options": [
+        "Mareşal ve Gazi",
+        "Başkomutan ve Cumhurbaşkanı",
+        "Paşa ve Halife",
+        "Başvekil ve Gazi"
+      ],
+      "answer": 0,
+      "explanation": "Sakarya Zaferi sonrasında TBMM, Mustafa Kemal'e 19 Eylül 1921'de mareşallik rütbesi ve gazilik unvanı vermiştir."
+    },
+    {
+      "id": "ags-tar-ek-108",
+      "category": "Atatürk İlke ve İnkılapları",
+      "question": "Türk Medeni Kanunu'nun 1926'da kabul edilmesiyle aşağıdaki alanlardan hangisinde önemli bir hukukî düzenleme yapılmıştır?",
+      "options": [
+        "Aile ve kişi hukuku",
+        "Askerî ceza hukuku",
+        "Deniz ticaret yolları",
+        "Dış borçların yönetimi"
+      ],
+      "answer": 0,
+      "explanation": "1926 Türk Medeni Kanunu aile, evlenme, boşanma, miras ve kişi hakları gibi alanlarda laik hukuk düzenine geçişi sağlamıştır."
+    },
+    {
+      "id": "ags-tar-ek-109",
+      "category": "Çağdaş Türk ve Dünya Tarihi",
+      "question": "Soğuk Savaş döneminde 1955'te kurulan Varşova Paktı'nın temel niteliği aşağıdakilerden hangisidir?",
+      "options": [
+        "Batı Avrupa ekonomik iş birliği örgütü olması",
+        "Sovyetler Birliği öncülüğünde Doğu Bloku'nun askerî ittifakı olması",
+        "Birleşmiş Milletlerin barış gücü olması",
+        "Bağlantısız ülkelerin siyasi teşkilatı olması"
+      ],
+      "answer": 1,
+      "explanation": "Varşova Paktı, Sovyetler Birliği öncülüğünde Doğu Bloku ülkelerinin 1955'te oluşturduğu askerî ittifaktır."
     }
   ]
 }
