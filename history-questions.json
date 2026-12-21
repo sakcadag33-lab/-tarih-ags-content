@@ -2547,6 +2547,266 @@
       ],
       "answer": 0,
       "explanation": "Tevhid-i Tedrisat Kanunu 3 Mart 1924'te kabul edilerek eğitim ve öğretim kurumları Millî Eğitim Bakanlığına bağlanmıştır."
+    },
+    {
+      "id": "ags-tar-ek-160",
+      "category": "İlk Türk Devletleri",
+      "question": "II. Göktürk Devleti'nin yeniden kurulmasını sağlayan ve İlteriş unvanıyla anılan hükümdar kimdir?",
+      "options": [
+        "Bilge Kağan",
+        "Kutluk Kağan",
+        "Kapgan Kağan",
+        "Mukan Kağan"
+      ],
+      "answer": 1,
+      "explanation": "Kutluk Kağan, Çin egemenliğine karşı mücadele ederek II. Göktürk Devleti'ni yeniden kurmuştur; İlteriş unvanıyla anılır."
+    },
+    {
+      "id": "ags-tar-ek-161",
+      "category": "İlk Türk Devletleri",
+      "question": "Orhun Yazıtları'nın yazarı olarak bilinen ve Bilge Kağan ile Kül Tigin adına dikilen yazıtların hazırlanmasında görev alan kişi kimdir?",
+      "options": [
+        "Tonyukuk",
+        "Yollug Tigin",
+        "Kaşgarlı Mahmud",
+        "Edip Ahmet Yükneki"
+      ],
+      "answer": 1,
+      "explanation": "Bilge Kağan ve Kül Tigin yazıtlarının metinleri Yollug Tigin tarafından yazılmıştır."
+    },
+    {
+      "id": "ags-tar-ek-162",
+      "category": "Türk-İslam Tarihi",
+      "question": "Karahanlı hükümdarı Satuk Buğra Han'ın İslamiyet'i kabul etmesi, Türk tarihi açısından hangi gelişmeyle ilişkilendirilir?",
+      "options": [
+        "Türklerin İslamiyet'i kabul sürecinin başlaması",
+        "Anadolu'da ilk Türk siyasi birliğinin kurulması",
+        "Büyük Selçuklu Devleti'nin yıkılması",
+        "Abbasi halifeliğinin sona ermesi"
+      ],
+      "answer": 0,
+      "explanation": "Satuk Buğra Han'ın İslamiyet'i kabulü, Karahanlılar çevresinde Türklerin İslamlaşma sürecinin önemli dönüm noktalarındandır."
+    },
+    {
+      "id": "ags-tar-ek-163",
+      "category": "Türkiye Selçuklu Tarihi",
+      "question": "1243 Kösedağ Savaşı'nda Türkiye Selçuklu Devleti hangi güç karşısında yenilmiştir?",
+      "options": [
+        "Bizans İmparatorluğu",
+        "İlhanlı-Moğol kuvvetleri",
+        "Memlük Devleti",
+        "Altın Orda Devleti"
+      ],
+      "answer": 1,
+      "explanation": "II. Gıyaseddin Keyhüsrev dönemindeki Kösedağ Savaşı'nda Türkiye Selçukluları Moğol kuvvetlerine yenilmiş ve Moğol nüfuzu altına girmiştir."
+    },
+    {
+      "id": "ags-tar-ek-164",
+      "category": "Türkiye Selçuklu Tarihi",
+      "question": "Türkiye Selçuklu Devleti'nin 1176 Miryokefalon Savaşı'nda Bizans'a karşı kazandığı zaferin temel sonucu hangisidir?",
+      "options": [
+        "Bizans'ın Anadolu'yu geri alma ümidinin büyük ölçüde zayıflaması",
+        "İstanbul'un Türkler tarafından fethedilmesi",
+        "Haçlı Seferleri'nin sona ermesi",
+        "Anadolu'da Moğol hâkimiyetinin başlaması"
+      ],
+      "answer": 0,
+      "explanation": "Miryokefalon Zaferi, Bizans'ın Anadolu'yu Türklerden geri alma ümidini büyük ölçüde kırmış ve Türklerin Anadolu'daki hâkimiyetini güçlendirmiştir."
+    },
+    {
+      "id": "ags-tar-ek-165",
+      "category": "Osmanlı Kuruluş Dönemi",
+      "question": "Osmanlı Devleti'nde Rumeli'de fethedilen yerlere Anadolu'dan Türk nüfus yerleştirilmesi uygulamasına ne ad verilir?",
+      "options": [
+        "Devşirme",
+        "İskân",
+        "Müsadere",
+        "İltizam"
+      ],
+      "answer": 1,
+      "explanation": "İskân politikası, fethedilen Rumeli topraklarında kalıcı Türk-İslam yerleşimini ve bölgenin güvenliğini sağlamayı amaçlamıştır."
+    },
+    {
+      "id": "ags-tar-ek-166",
+      "category": "Osmanlı Kültür ve Medeniyeti",
+      "question": "Osmanlı Devleti'nde padişahın mutlak vekili olarak devlet yönetiminde en yüksek yürütme yetkisine sahip görevli kimdir?",
+      "options": [
+        "Defterdar",
+        "Kazasker",
+        "Sadrazam",
+        "Nişancı"
+      ],
+      "answer": 2,
+      "explanation": "Sadrazam, padişahın mutlak vekili olarak Divan-ı Hümayun'a başkanlık edebilir ve merkezî yönetimin başında bulunurdu."
+    },
+    {
+      "id": "ags-tar-ek-167",
+      "category": "Osmanlı Kültür ve Medeniyeti",
+      "question": "Osmanlı klasik döneminde askerî ve idari görevler karşılığında belirli vergi gelirlerinin hizmet sahiplerine bırakıldığı dirlik sisteminin en yaygın türü hangisidir?",
+      "options": [
+        "Mukataa",
+        "Tımar",
+        "İltizam",
+        " malikâne"
+      ],
+      "answer": 1,
+      "explanation": "Tımar, belirli vergi gelirlerinin hizmet karşılığında sipahilere bırakıldığı dirlik sisteminin yaygın türüdür; taşra askerî teşkilatını desteklemiştir."
+    },
+    {
+      "id": "ags-tar-ek-168",
+      "category": "Osmanlı Yenileşme Tarihi",
+      "question": "1808 yılında ayanlarla II. Mahmut arasında imzalanan ve padişahın yetkilerinin ilk kez yazılı bir belgeyle sınırlandırılması bakımından önem taşıyan belge hangisidir?",
+      "options": [
+        "Tanzimat Fermanı",
+        "Sened-i İttifak",
+        "Islahat Fermanı",
+        "Kanun-i Esasi"
+      ],
+      "answer": 1,
+      "explanation": "Sened-i İttifak, 1808'de II. Mahmut ile ayanlar arasında imzalanmış; Osmanlı tarihinde merkezî iktidarın yetkilerinin yazılı bir belgeyle sınırlandırılması açısından önem kazanmıştır."
+    },
+    {
+      "id": "ags-tar-ek-169",
+      "category": "Osmanlı Dağılma Dönemi",
+      "question": "Osmanlı Devleti'nin ilk anayasası olan Kanun-i Esasi hangi padişah döneminde ilan edilmiştir?",
+      "options": [
+        "Abdülaziz",
+        "II. Abdülhamit",
+        "Abdülmecit",
+        "V. Mehmet Reşat"
+      ],
+      "answer": 1,
+      "explanation": "Kanun-i Esasi, II. Abdülhamit döneminde 23 Aralık 1876'da ilan edilmiş ve I. Meşrutiyet başlamıştır."
+    },
+    {
+      "id": "ags-tar-ek-170",
+      "category": "İnkılap Tarihi ve Atatürkçülük",
+      "question": "Türkiye Büyük Millet Meclisi'nin kabul ettiği 1921 Teşkilât-ı Esasiye Kanunu'nun yönetim anlayışını en iyi ifade eden ilke hangisidir?",
+      "options": [
+        "Egemenlik kayıtsız şartsız milletindir",
+        "Egemenlik hanedana aittir",
+        "Güçler ayrılığı kesin biçimde uygulanır",
+        "Halifelik yürütmenin temelidir"
+      ],
+      "answer": 0,
+      "explanation": "1921 Anayasası'nın 1. maddesi egemenliğin kayıtsız şartsız millete ait olduğunu belirtmiş ve millî egemenlik ilkesini esas almıştır."
+    },
+    {
+      "id": "ags-tar-ek-171",
+      "category": "Millî Mücadele",
+      "question": "Türkiye Büyük Millet Meclisi Hükûmeti ile Fransa arasında imzalanan ve Güney Cephesi'ndeki çatışmaları sona erdiren antlaşma hangisidir?",
+      "options": [
+        "Gümrü Antlaşması",
+        "Ankara Antlaşması",
+        "Moskova Antlaşması",
+        "Kars Antlaşması"
+      ],
+      "answer": 1,
+      "explanation": "20 Ekim 1921 Ankara Antlaşması, TBMM Hükûmeti ile Fransa arasında imzalanmış ve Güney Cephesi'ndeki savaş durumunu sona erdirmiştir."
+    },
+    {
+      "id": "ags-tar-ek-172",
+      "category": "Millî Mücadele",
+      "question": "Türk-Yunan Savaşı'nı sona erdiren Mudanya Ateşkes Antlaşması hangi tarihte imzalanmıştır?",
+      "options": [
+        "11 Ekim 1922",
+        "24 Temmuz 1923",
+        "20 Ekim 1921",
+        "30 Ağustos 1922"
+      ],
+      "answer": 0,
+      "explanation": "Mudanya Ateşkes Antlaşması 11 Ekim 1922'de imzalanmış, Doğu Trakya'nın savaş yapılmadan Türkiye'ye bırakılmasının yolunu açmıştır."
+    },
+    {
+      "id": "ags-tar-ek-173",
+      "category": "İnkılap Tarihi ve Atatürkçülük",
+      "question": "Türkiye'nin başkentinin Ankara olarak belirlenmesi hangi tarihte kabul edilmiştir?",
+      "options": [
+        "23 Nisan 1920",
+        "13 Ekim 1923",
+        "29 Ekim 1923",
+        "3 Mart 1924"
+      ],
+      "answer": 1,
+      "explanation": "Ankara, 13 Ekim 1923'te çıkarılan kanunla Türkiye Devleti'nin başkenti olmuştur."
+    },
+    {
+      "id": "ags-tar-ek-174",
+      "category": "Atatürk İlke ve İnkılapları",
+      "question": "Türkiye'de uluslararası takvim ve saat sisteminin kabul edilmesini sağlayan düzenleme hangi yıl yürürlüğe girmiştir?",
+      "options": [
+        "1924",
+        "1925",
+        "1926",
+        "1928"
+      ],
+      "answer": 1,
+      "explanation": "Miladi takvim ve uluslararası saat sistemine geçişi düzenleyen kanunlar 1925 yılında kabul edilmiş, uygulama 1 Ocak 1926'da başlamıştır."
+    },
+    {
+      "id": "ags-tar-ek-175",
+      "category": "Atatürk İlke ve İnkılapları",
+      "question": "Türk kadınlarına milletvekili seçme ve seçilme hakkı hangi yıl verilmiştir?",
+      "options": [
+        "1930",
+        "1933",
+        "1934",
+        "1937"
+      ],
+      "answer": 2,
+      "explanation": "Kadınlara milletvekili seçme ve seçilme hakkı 5 Aralık 1934'te yapılan anayasa değişikliğiyle tanınmıştır."
+    },
+    {
+      "id": "ags-tar-ek-176",
+      "category": "Çağdaş Türk ve Dünya Tarihi",
+      "question": "I. Dünya Savaşı'nı resmen sona erdiren ve Almanya ile İtilaf Devletleri arasında imzalanan antlaşma hangisidir?",
+      "options": [
+        "Saint-Germain Antlaşması",
+        "Versay Antlaşması",
+        "Neuilly Antlaşması",
+        "Sevr Antlaşması"
+      ],
+      "answer": 1,
+      "explanation": "Versay Antlaşması 28 Haziran 1919'da Almanya ile İtilaf Devletleri arasında imzalanmış ve Almanya'ya ağır koşullar getirmiştir."
+    },
+    {
+      "id": "ags-tar-ek-177",
+      "category": "Çağdaş Türk ve Dünya Tarihi",
+      "question": "Milletler Cemiyeti'nin kurulması aşağıdaki uluslararası düzenlemelerden hangisiyle öngörülmüştür?",
+      "options": [
+        "Versay Antlaşması",
+        "Yalta Konferansı",
+        "Potsdam Konferansı",
+        "Briand-Kellogg Paktı"
+      ],
+      "answer": 0,
+      "explanation": "Milletler Cemiyeti'nin kurulması, I. Dünya Savaşı sonrasında hazırlanan Versay Antlaşması ve Paris Barış Konferansı düzeni içinde öngörülmüştür."
+    },
+    {
+      "id": "ags-tar-ek-178",
+      "category": "Çağdaş Türk ve Dünya Tarihi",
+      "question": "Berlin Duvarı'nın yıkılması hangi yıl gerçekleşmiştir?",
+      "options": [
+        "1985",
+        "1989",
+        "1991",
+        "1993"
+      ],
+      "answer": 1,
+      "explanation": "Berlin Duvarı 9 Kasım 1989'da açılmış ve yıkılması Soğuk Savaş'ın sona eriş sürecinin simgelerinden biri olmuştur."
+    },
+    {
+      "id": "ags-tar-ek-179",
+      "category": "Çağdaş Türk ve Dünya Tarihi",
+      "question": "Sovyetler Birliği'nin dağılmasının ardından bağımsızlığını ilan eden Türk cumhuriyetlerinden hangisi Orta Asya'da yer almaz?",
+      "options": [
+        "Kazakistan",
+        "Kırgızistan",
+        "Azerbaycan",
+        "Türkmenistan"
+      ],
+      "answer": 2,
+      "explanation": "Azerbaycan Güney Kafkasya'da yer alır; Kazakistan, Kırgızistan ve Türkmenistan ise Orta Asya cumhuriyetleridir."
     }
   ]
 }
